@@ -457,7 +457,7 @@ def accueil():
     photo = re.search(r"!\[(.*?)\]\((.*?)\)", parts[t_visite])
     faq_h, faq = corps("## " + t_faq + "\n" + parts[t_faq])
     cas = "".join(f'<li><a href="{N[k]["url"]}"><span>{p}</span><small>{N[k]["court"]}, {"dès " + N[k]["prix"] + " €" if N[k].get("prix") else "sur devis"}</small></a></li>' for p, k in puces(t_cas))
-    m = f"""<section class="heros"><div class="large"><figure>{img(a["photo"], "(min-width:900px) 540px, 100vw", True)}<figcaption>{a["legende"]}</figcaption></figure>
+    m = f"""<section class="heros"><div class="large"><figure>{img(a["photo"], "(min-width:900px) 540px, (min-width:700px) 46vw, 100vw", True)}<figcaption>{a["legende"]}</figcaption></figure>
 <div class="mots"><p class="salut">{a["salut"]}</p><h1>{a["h1"]}</h1><p class="chapo">{a["chapo"]}</p><div class="actions">{B_TEL}{B_WA}</div>{NOTE_AVIS}</div></div></section>
 <section class="s gris" id="nuisibles"><div class="large"><h2>{t_cas}</h2><ul class="cas">{cas}<li><a href="{WA}" rel="noopener"><span>Je ne sais pas ce que c'est</span><small>Envoyez-moi une photo</small></a></li></ul><div class="aussi">{texte(t_aussi)}</div></div></section>
 <section class="s" id="avis"><div class="large"><h2>{ACCROCHE}</h2><div class="vedette">{temoignages(a["avis"].split())}</div>{temoignages(a["avis_suite"].split())}<p class="petit">{re.sub("</?p>", "", AVERTI)} <a href="{LIEN_AVIS}" rel="noopener">Lire tous les avis sur Google</a></p></div></section>

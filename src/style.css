@@ -211,12 +211,18 @@ tbody th{font-weight:700}.prix td:last-child{white-space:nowrap;font-weight:700}
 @media(max-width:700px){.pied{margin-top:169px}.pied::before{height:169px;background-size:900px auto;background-position:-215px 100%}}
 @media(max-width:560px){.heros .actions .bouton,.tete .actions .bouton{width:100%}.panonceau{font-size:.94rem}.s{padding:52px 0}}
 @media(min-width:640px){.familles,.avis:not(:has(>:only-child)),.secteurs,.articles{grid-template-columns:1fr 1fr}.liens{grid-template-columns:1fr 1fr}.form .deux{display:grid;grid-template-columns:1fr 1fr;gap:16px}.bloc-form{padding:32px}.cases{grid-template-columns:1fr 1fr}.pied .large{grid-template-columns:1.2fr 1fr 1fr;gap:34px}.pied .large>:first-child{grid-column:auto}}
-@media(min-width:900px){
-.s{padding:76px 0}
-.heros .large{width:min(1200px,100% - 40px);grid-template-columns:1.08fr .92fr;gap:64px;align-items:center}
-.heros figure{order:2;padding:32px 0 26px}.heros figure img{aspect-ratio:auto;height:min(680px,calc(100vh - 190px));min-height:500px;border-radius:14px;object-position:50% 20%}
+@media(min-width:540px) and (max-width:699px){.heros figure img{aspect-ratio:16/9}}
+@media(min-width:540px) and (max-width:899px){.tete figure img{aspect-ratio:16/9}.tete figure.haute img{aspect-ratio:16/9;object-position:50% 12%}}
+@media(min-width:700px){
+.heros .large{width:min(1200px,100% - 40px);grid-template-columns:1.08fr .92fr;gap:36px;align-items:center}
+.heros figure{order:2;padding:32px 0 26px}.heros figure img{aspect-ratio:auto;height:min(560px,calc(100vh - 220px));min-height:400px;border-radius:14px;object-position:50% 20%}
 .heros figcaption{padding:8px 2px 0}
 .mots{padding:40px 0}
+}
+@media(min-width:900px){
+.s{padding:76px 0}
+.heros .large{gap:64px}
+.heros figure img{height:min(680px,calc(100vh - 190px));min-height:500px}
 .cas{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
 .est{grid-template-columns:1.45fr 1fr;gap:56px}
 .etapes{gap:26px}.duo{grid-template-columns:1fr 1fr;gap:64px}.duo.court{grid-template-columns:.8fr 1.2fr}

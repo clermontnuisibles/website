@@ -77,7 +77,7 @@ window.SiteConfig = {
   /** URL absolue du proxy (GET ?placeId=…), ex. https://xx.workers.dev/places */
   googlePlacesProxyUrl: '',
   /** Clé API — uniquement si vous n’utilisez pas de proxy (moins sûr en public) */
-  googlePlacesApiKey: 'AIzaSyD7gyfBuKi1E6Tc9-zm-FCX3v0gGU1BzUA',
+  googlePlacesApiKey: '',
 
   /**
    * Snapshot Places généré par le CI (scripts/fetch-google-place.mjs) → src/data/google-place-snapshot.json

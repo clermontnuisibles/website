@@ -450,7 +450,7 @@ def accueil():
 <section class="s" id="communes"><div class="large"><h2>Partout dans le Puy-de-Dôme</h2><p class="chapo">Le déplacement est gratuit dans tout le département, en ville comme à la campagne.</p>{PLAQUES}</div></section>
 <section class="s gris"><div class="large faq">{h}</div></section>"""
     m = typo(m) + APPEL("Laissez votre numéro, je vous rappelle", "Vous êtes au travail ou vous ne pouvez pas parler ? Indiquez votre commune et le nuisible, je m'occupe du reste.")
-    page("/", a["titre"], a["description"], m, [org_complet(), {"@type": "WebSite", "@id": URL + "/#site", "url": URL + "/", "name": "Clermont Nuisibles", "inLanguage": "fr", "publisher": {"@id": URL + "/#entreprise"}}, ld_faq(faq)], maj=a["maj"])
+    page("/", a["titre"], a["description"], m, [org_complet(), {"@type": "WebSite", "@id": URL + "/#site", "url": URL + "/", "name": "Clermont Nuisibles", "inLanguage": "fr"}, ld_faq(faq)], maj=a["maj"])
 
 
 accueil()

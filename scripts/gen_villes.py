@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Génère les pages villes de clermont-nuisibles.fr (src/zones-intervention/...)."""
+raise SystemExit("Ne plus lancer : les pages communes ont été enrichies à la main (26/12/2026).")
 import json, re, sys, html
 from pathlib import Path
 

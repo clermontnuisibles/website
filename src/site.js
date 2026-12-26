@@ -1,20 +1,64 @@
-(function(){var b=document.querySelector('.burger'),m=document.getElementById('menu');
-if(b&&m){b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)})}
-var hm=document.querySelector('.has-mega>a');
-if(hm){hm.addEventListener('click',function(e){if(window.matchMedia('(max-width:980px)').matches){e.preventDefault();hm.parentNode.classList.toggle('sub-open')}})}
-var fb=document.querySelectorAll('.filters button'),cs=document.querySelectorAll('#cards .card');
-fb.forEach(function(x){x.addEventListener('click',function(){fb.forEach(function(y){y.classList.remove('on')});x.classList.add('on');var f=x.getAttribute('data-f');
-cs.forEach(function(c){c.style.display=(f==='all'||c.getAttribute('data-g')===f)?'':'none'})})});
-var f=document.querySelector('form[data-formspree]');
-if(f){f.addEventListener('submit',function(e){e.preventDefault();var ok=document.getElementById('ok'),ko=document.getElementById('ko'),btn=f.querySelector('button');
-if(btn){btn.disabled=true;btn.textContent='Envoi…'}
-fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}}).then(function(r){
-if(r.ok){f.reset();f.style.display='none';ko.style.display='none';ok.style.display='block';ok.scrollIntoView({behavior:'smooth',block:'center'})}else{throw 0}
-}).catch(function(){ko.style.display='block';if(btn){btn.disabled=false;btn.textContent='Envoyer'}})})}})();
-(function(){document.querySelectorAll('[data-est]').forEach(function(e){var v={},r=e.querySelector('.est-r');
-e.querySelectorAll('.opts button').forEach(function(b){b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){
-var g=b.parentNode;g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});v[g.dataset.k]=b.textContent;if(g.dataset.k==='n')v.p=b.dataset.p;
-if(!(v.n&&v.l&&v.u))return;
-var pro=v.l==='Commerce ou restaurant'||v.l==='Immeuble',t=(v.p&&!pro)?'À partir de '+v.p+' € TTC':'Sur devis gratuit';
-var m='Bonjour, je souhaite un devis. Nuisible : '+v.n+'. Lieu : '+v.l+'. Délai : '+v.u+'. Ma commune : ';
-r.innerHTML='<p class="px">'+t+'</p><p>Déplacement et devis gratuits. Le prix exact dépend de la surface et de l\'infestation, et vous est donné avant l\'intervention.</p><div class="cta-row"><a class="btn btn-red" href="tel:+33766502938">Appeler 07 66 50 29 38</a><a class="btn btn-wa" rel="noopener" href="https://wa.me/33766502938?text='+encodeURIComponent(m)+'">Envoyer ma demande sur WhatsApp</a></div>'})})})})();
+(function () {
+  'use strict';
+  var d = document;
+  function tous(s, r) { return Array.prototype.slice.call((r || d).querySelectorAll(s)); }
+
+  // Menu
+  var burger = d.querySelector('.burger'), menu = d.getElementById('menu');
+  function fermer(sauf) { tous('.menu [aria-expanded=true]').forEach(function (b) { if (b !== sauf) b.setAttribute('aria-expanded', 'false'); }); }
+  if (burger && menu) burger.addEventListener('click', function () {
+    var o = menu.classList.toggle('ouvert'); burger.setAttribute('aria-expanded', o); burger.textContent = o ? 'Fermer' : 'Menu'; if (!o) fermer();
+  });
+  tous('.menu button').forEach(function (b) {
+    b.addEventListener('click', function () { var o = b.getAttribute('aria-expanded') === 'true'; fermer(b); b.setAttribute('aria-expanded', !o); });
+  });
+  d.addEventListener('click', function (e) { if (menu && !menu.contains(e.target) && window.innerWidth > 1079) fermer(); });
+  d.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape' || !menu) return;
+    var b = d.querySelector('.menu [aria-expanded=true]'); fermer();
+    if (b) b.focus(); else if (menu.classList.contains('ouvert')) { burger.click(); burger.focus(); }
+  });
+
+  // Accueil : le panneau reprend le nuisible survolé
+  var pan = d.querySelector('.heros .panneau'), plaque = d.querySelector('.heros .panonceau');
+  if (pan && window.matchMedia('(hover:hover)').matches) {
+    var mot = pan.firstElementChild, depart = [mot.textContent, plaque.textContent];
+    var ecrire = function (a, b) {
+      if (mot.textContent === a) return;
+      mot.textContent = a; plaque.textContent = b; pan.classList.remove('trace'); void pan.offsetWidth; pan.classList.add('trace');
+    };
+    tous('.choix a[data-n]').forEach(function (a) {
+      ['mouseenter', 'focus'].forEach(function (ev) { a.addEventListener(ev, function () { ecrire(a.dataset.n, a.dataset.p); }); });
+    });
+    d.querySelector('.choix ul').addEventListener('mouseleave', function () { ecrire(depart[0], depart[1]); });
+  }
+
+  // Formulaires (Formspree)
+  tous('form[data-envoi]').forEach(function (f) {
+    var bloc = f.parentNode, ok = bloc.querySelector('.ok'), ko = bloc.querySelector('.ko'), bt = f.querySelector('button[type=submit]'), txt = bt.textContent;
+    f.addEventListener('submit', function (e) {
+      e.preventDefault(); bt.disabled = true; bt.textContent = 'Envoi en cours…'; ko.hidden = true;
+      fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } }).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.reset(); f.hidden = true; ok.hidden = false; ok.focus(); ok.scrollIntoView({ block: 'center' });
+      }).catch(function () { ko.hidden = false; ko.focus(); bt.disabled = false; bt.textContent = txt; });
+    });
+  });
+
+  // Estimation en trois questions
+  tous('[data-est]').forEach(function (e) {
+    var v = {}, r = e.querySelector('.est-r');
+    tous('.opts button', e).forEach(function (b) {
+      b.setAttribute('aria-pressed', 'false');
+      b.addEventListener('click', function () {
+        var g = b.parentNode; tous('button', g).forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+        v[g.dataset.k] = b.textContent; if (g.dataset.k === 'n') v.p = b.dataset.p;
+        if (!(v.n && v.l && v.u)) return;
+        var pro = v.l === 'Commerce ou restaurant' || v.l === 'Immeuble';
+        var t = v.p && !pro ? 'À partir de ' + v.p + '\u00a0€\u00a0TTC' : 'Sur devis gratuit';
+        var m = 'Bonjour, je souhaite un devis. Nuisible : ' + v.n + '. Lieu : ' + v.l + '. Délai : ' + v.u + '. Ma commune : ';
+        r.innerHTML = '<p class="px">' + t + '</p><p>Déplacement et devis gratuits. Le prix exact dépend de la surface et de l’infestation. Il vous est donné avant l’intervention.</p><div class="actions"><a class="bouton rouge" href="tel:+33766502938">Appeler 07 66 50 29 38</a><a class="bouton wa" rel="noopener" href="https://wa.me/33766502938?text=' + encodeURIComponent(m) + '">Envoyer sur WhatsApp</a></div>';
+      });
+    });
+  });
+})();

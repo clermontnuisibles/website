@@ -1,12 +1,12 @@
 titre: Dératisation restaurant Clermont-Ferrand | Contrat et rapport
 h1: Dératisation et cafards en restaurant à Clermont-Ferrand
-description: Restaurants, boulangeries, commerces de bouche à Clermont-Ferrand : rongeurs et cafards traités hors service, rapport pour vos contrôles. Devis gratuit.
+description: Restaurants, boulangeries, commerces de bouche à Clermont-Ferrand : rongeurs et cafards traités avant ouverture, rapport pour vos contrôles. Devis gratuit.
 menu: Restaurants et métiers de bouche
 service: Dératisation et désinsectisation pour restaurants
 panneau: Restaurants
-plaque: Passage hors service
+plaque: Passage avant ouverture
 resume: Rongeurs et cafards tenus hors de la cuisine, rapport prêt pour le contrôle.
-chapo: Une crotte de souris en réserve ou un cafard derrière le piano, et c'est toute une réputation qui se joue. J'interviens hors service, je traite et je vous laisse un dossier propre.
+chapo: Une crotte de souris en réserve ou un cafard derrière le piano, et c'est toute une réputation qui se joue. J'interviens en dehors du service, je traite et je vous laisse un dossier propre.
 ---
 ## L'essentiel
 - Urgence : Appelez, je passe dans la journée, avant ou après le service
@@ -41,7 +41,7 @@ En boulangerie, la chaleur du four et la farine attirent aussi les mites aliment
 ### Un contrat de dératisation est-il obligatoire pour un restaurant ?
 Non, aucun texte n'impose un contrat. La règle est d'avoir des méthodes adaptées pour lutter contre les nuisibles et de pouvoir le montrer. Un contrat avec rapports est la solution la plus simple, mais des interventions ponctuelles bien documentées peuvent suffire à un petit établissement.
 ### Dois-je fermer pendant le traitement ?
-Rarement. Le gel et les pièges se posent hors service. Si une fermeture de quelques heures est nécessaire, je vous le dis avant.
+Rarement. Le gel et les pièges se posent en dehors du service. Si une fermeture de quelques heures est nécessaire, je vous le dis avant.
 ### Pouvez-vous intervenir avant un contrôle annoncé ?
 Oui. Je fais un état des lieux, je traite si besoin et je vous liste les points à corriger.
 ### Combien de passages par an faut-il ?

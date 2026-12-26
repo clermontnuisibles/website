@@ -11,7 +11,7 @@ chapo: Dans un immeuble, un nuisible ne connaît ni les lots ni les paliers. Je 
 ## L'essentiel
 - Périmètre : Caves, gaines, locaux poubelles, parkings, combles, logements signalés
 - Devis : Détaillé par zone et par lot, prêt à joindre à une convocation
-- Communication : Affiche et consignes pour les résidents, fournies
+- Communication : Affiche et consignes pour les résidents, sur demande
 - Rapport : Un document unique pour le syndic, sans exposer un occupant
 - Contrat : Un à quatre passages par an, selon l'immeuble
 ## Pourquoi un seul logement ne suffit pas

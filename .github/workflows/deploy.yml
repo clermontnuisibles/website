@@ -1,11 +1,8 @@
-name: Déploiement GitHub Pages
+name: Mise en ligne du site
 
 on:
   push:
     branches: ["main"]
-  # Tous les lundis 05:15 UTC (~06:15 hiver Paris) : snapshot Google Places + redéploiement
-  schedule:
-    - cron: "15 5 * * 1"
   workflow_dispatch:
 
 permissions:
@@ -27,37 +24,15 @@ jobs:
       - name: Récupération du code
         uses: actions/checkout@v6
 
-      - name: Node.js (snapshot Places)
-        uses: actions/setup-node@v4
-        with:
-          node-version: "22"
-
-      - name: Snapshot Google Places (planifié ou manuel)
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-        env:
-          GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
-          GOOGLE_PLACES_HTTP_REFERER: ${{ vars.GOOGLE_PLACES_HTTP_REFERER }}
-          # Optionnel — liste exhaustive des avis (OAuth, compte propriétaire) ; prioritaire sur Places
-          GOOGLE_GBP_CLIENT_ID: ${{ secrets.GOOGLE_GBP_CLIENT_ID }}
-          GOOGLE_GBP_CLIENT_SECRET: ${{ secrets.GOOGLE_GBP_CLIENT_SECRET }}
-          GOOGLE_GBP_REFRESH_TOKEN: ${{ secrets.GOOGLE_GBP_REFRESH_TOKEN }}
-          GOOGLE_GBP_REVIEWS_PARENT: ${{ secrets.GOOGLE_GBP_REVIEWS_PARENT }}
-        run: node scripts/fetch-google-place.mjs
-
       - name: Configuration de GitHub Pages
         uses: actions/configure-pages@v6
 
-      - name: Injection de l'URL dans le sitemap
-        run: |
-          SITE_URL=$(grep "siteUrl:" src/js/config.js | sed "s/.*siteUrl: *'\([^']*\)'.*/\1/")
-          sed -i "s|SITE_URL|$SITE_URL|g" src/sitemap.xml
-
-      - name: Upload de l'artifact
+      - name: Envoi du dossier src
         uses: actions/upload-pages-artifact@v4
         with:
           path: "src"
 
-      - name: Déploiement sur GitHub Pages
+      - name: Mise en ligne
         id: deployment
         uses: actions/deploy-pages@v5
 

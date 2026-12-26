@@ -347,7 +347,8 @@ APPEL = lambda t, x: f'<section class="s volvic"><div class="large duo"><div>{VI
 COURT = {
     "avis": lambda *k: temoignages(k),
     "barres": lambda *_: '<ul class="barres">' + "".join(f'<li>{a}<i style="--v:{b}">{b} %</i></li>' for a, b in SITE["barometre"]) + "</ul>",
-    "tarifs": lambda *_: '<div class="defile prix"><table><thead><tr><th scope="col">Nuisible</th><th scope="col">Prix de départ</th></tr></thead><tbody>' + "".join(f'<tr><td><a href="{n["url"]}">{n["nom"]}</a></td><td>{prix(n)}</td></tr>' for _, l in FAM for n in l) + '<tr><td><a href="/professionnels/">Contrats professionnels</a></td><td>Sur devis gratuit</td></tr></tbody></table></div>',
+    "tarifs": lambda *_: ('<ul class="grille">' + "".join(f'<li><a href="{n["url"]}"><span>{n["nom"]}</span><b><small>dès</small> {n["prix"]} €</b></a></li>' for n in sorted((n for _, l in FAM for n in l if n.get("prix")), key=lambda n: ["rats", "souris", "punaises-de-lit", "cafards", "guepes", "frelons-asiatiques"].index(n["cle"]))) + "</ul>"
+        + "<p>Pour le reste, je fais un devis gratuit : " + ", ".join(f'<a href="{n["url"]}">{n["nom"][0].lower() + n["nom"][1:]}</a>' for _, l in FAM for n in l if not n.get("prix")) + ' et <a href="/professionnels/">contrats pour les professionnels</a>. Ça change trop d\'un endroit à l\'autre pour afficher un prix. Envoyez-moi une photo et la surface, je vous donne une première idée.</p>'),
     "nuisibles": lambda *_: LISTE_N,
     "contact": lambda *_: f'<div class="actions">{B_TEL}{B_WA}</div>',
 }

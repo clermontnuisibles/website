@@ -21,10 +21,10 @@ Un studio et une maison de trois étages, ce n'est pas le même travail. Voilà 
 - l'accès : un nid en hauteur, des combles bas, une cave étroite
 - la méthode, par exemple la chaleur ou un produit pour les punaises de lit
 - le nombre de passages, qui est écrit sur le devis
-| Situation | Prix de départ | Ce qui peut l'augmenter |
-| Nid de guêpes sous un avant-toit accessible | 80 € TTC | Une grande hauteur, un second nid |
-| Souris dans un appartement | 90 € TTC | Plusieurs étages, la cave et les combles à traiter |
-| Punaises de lit dans une chambre | 120 € TTC | Plusieurs pièces, un canapé touché |
+Par exemple :
+- **Un nid de guêpes sous un avant-toit :** à partir de 80 € TTC. C'est plus s'il est très haut ou s'il y en a deux.
+- **Des souris dans un appartement :** à partir de 90 € TTC. C'est plus s'il faut aussi traiter la cave, les combles ou plusieurs étages.
+- **Des punaises de lit dans une chambre :** à partir de 120 € TTC. C'est plus si elles sont aussi dans d'autres pièces ou dans le canapé.
 ## Questions fréquentes
 ### Le devis est vraiment gratuit ?
 Oui, et il ne vous engage à rien. Souvent, une photo sur WhatsApp me suffit pour vous donner un prix.

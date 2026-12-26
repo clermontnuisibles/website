@@ -85,6 +85,7 @@ a:hover{text-decoration-thickness:2px}
 .salut{font:850 clamp(2.3rem,1.5rem + 3.6vw,4.1rem)/1.02 var(--titres);letter-spacing:-.02em;margin:0;text-wrap:balance}
 .mots h1{font-size:clamp(1.24rem,1.1rem + .7vw,1.6rem);font-weight:800;line-height:1.2;letter-spacing:0;margin:.7em 0 0}
 .mots .chapo{margin:.7em 0 1.3em;color:var(--volvic)}
+.chapo{text-wrap:pretty}
 .note{display:flex;flex-wrap:wrap;align-items:center;gap:.35em .7em;margin:0}
 .note a{color:var(--volvic);font-weight:700}
 .etoiles{display:inline-flex;gap:2px;color:var(--etoile)}.etoiles svg{width:21px;height:21px;fill:currentColor;stroke:#9A6A00;stroke-width:.7}
@@ -105,6 +106,7 @@ a:hover{text-decoration-thickness:2px}
 .grille a:hover span{text-decoration:underline}
 .grille+.actions{margin:24px 0 0}
 .grille b{font:850 2.1rem/1 var(--titres);white-space:nowrap}.grille small{font:400 1rem/1 Texte,Titres,TexteSecours,Arial,sans-serif;color:var(--gris)}
+.texte .grille{padding:0;margin-bottom:1.4em}.texte .grille li{margin:0}
 .bilan{margin-top:34px;max-width:70ch}.bilan p{margin:0}
 
 /* estimation */
@@ -160,6 +162,7 @@ details>div{padding:0 0 8px;max-width:70ch}
 .tete .chapo{color:var(--volvic);margin:.9em 0 .9em}.tete .tarif{margin:0 0 1.25em;max-width:62ch;text-wrap:pretty}.tarif b{color:var(--rouge-f)}
 .tete figure{margin:0}.tete figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}.tete figure.haute img{aspect-ratio:1;object-position:50% 6%}.tete figcaption{font-size:.96rem;color:var(--gris);padding-top:.5em}
 .corps .large{display:grid;gap:44px;padding:20px 0 64px}
+.s.gris+.corps .large{padding-top:52px}
 .texte{max-width:72ch;min-width:0}
 .texte h2{margin:1.55em 0 .5em;font-size:clamp(1.5rem,1.25rem + 1vw,2rem)}.texte>h2:first-child{margin-top:0}
 .texte h3{margin:1.4em 0 .4em}

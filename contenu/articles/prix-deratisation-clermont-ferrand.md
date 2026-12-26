@@ -7,43 +7,38 @@ maj: 2026-12-26
 photo: rat
 legende: Rat brun photographié lors d'une intervention.
 nuisibles: rats souris fouines
-chapo: À partir de 90 € TTC chez Clermont Nuisibles, déplacement compris. Voici ce qui fait monter ou non la facture, et comment comparer deux devis sans se faire avoir.
+chapo: Chez moi, à partir de 90 € TTC, déplacement compris. Je vous explique ce qui fait monter la facture, et comment comparer deux devis sans vous faire avoir.
 ---
-## À retenir
-- Une dératisation démarre à 90 € TTC, pour des rats comme pour des souris.
-- Le devis et le déplacement sont gratuits dans tout le Puy-de-Dôme.
-- Rats et souris sont garantis 6 mois.
-- Comparez toujours le prix total : nombre de passages, déplacement et TVA compris.
-## Ce qui fait varier le prix
+## Ce qui change le prix
 | Ce qui compte | Pourquoi |
-| La surface et le nombre de niveaux | Plus de postes à poser et à relever |
-| L'accès | Un vide sanitaire ou des combles bas prennent plus de temps |
-| L'ancienneté du problème | Une colonie installée demande plus de contrôles |
-| La présence d'enfants, d'animaux ou de nourriture | On passe au piégeage, plus long à suivre |
-| La fermeture des accès | Selon que vous la faites vous-même ou non |
-Le nombre exact de rats compte peu : personne ne peut le connaître à la première visite.
+| La surface et le nombre d'étages | Il y a plus de boîtes à poser et à relever |
+| L'accès | Dans un vide sanitaire ou des combles bas, ça prend plus de temps |
+| Depuis combien de temps ils sont là | Il faut revenir contrôler plus souvent |
+| Des enfants, des animaux, de la nourriture à côté | On passe aux pièges, c'est plus long à suivre |
+| Les trous à boucher | Ça dépend si vous le faites vous-même |
+Le nombre de rats, lui, ne change pas grand-chose. Personne ne peut le connaître à la première visite.
 ## Ce qui est compris chez moi
-- La recherche des points d'entrée
-- La pose de postes fermés à clé ou de pièges
-- Le ou les contrôles prévus au devis
-- Un rapport d'intervention daté
+- Chercher par où ils entrent
+- Poser les boîtes fermées à clé ou les pièges
+- Le ou les contrôles prévus sur le devis
+- Un rapport daté
 - Le déplacement, dans tout le département
-- La garantie de 6 mois : s'ils reviennent, je repasse gratuitement
-## Cinq questions à poser avant de signer, à n'importe quelle entreprise
-1. Le prix est-il TTC, déplacement compris ?
+- La garantie de 6 mois : s'ils reviennent, je reviens, et vous ne repayez pas
+## Cinq questions à poser avant de signer, à moi comme aux autres
+1. Le prix est TTC, déplacement compris ?
 2. Combien de passages sont inclus ?
-3. Que se passe-t-il si les rats reviennent dans deux mois ?
-4. Qui viendra : vous, un salarié ou un sous-traitant ?
-5. Avez-vous le Certibiocide ? Il est obligatoire pour utiliser les produits professionnels
-Une réponse floue à l'une de ces questions doit vous alerter. Méfiez-vous surtout des prix très bas annoncés au téléphone puis multipliés sur place : exigez un devis écrit avant le début des travaux.
-## Peut-on le faire soi-même ?
-Pour une souris isolée, oui : quelques pièges bien placés le long des murs et des entrées bouchées suffisent parfois. Pour des rats, plusieurs niveaux ou un immeuble, les produits du commerce retardent surtout la solution. Et un appât posé en vrac peut tuer le chien du voisin.
-## Qui paie dans une location ?
-En principe le propriétaire, car il doit louer un logement sans nuisibles. [Les règles et un modèle de message sont ici](/blog/nuisibles-location-qui-paie/).
+3. Il se passe quoi si les rats reviennent dans deux mois ?
+4. Qui va venir : vous, un salarié ou un sous-traitant ?
+5. Vous avez le Certibiocide ? Il est obligatoire pour utiliser les produits professionnels
+Si on vous répond à côté, méfiez-vous. Surtout quand le prix est très bas au téléphone et qu'il se multiplie une fois sur place. Demandez un devis écrit avant que le travail commence.
+## Vous pouvez le faire vous-même ?
+Pour une souris toute seule, oui. Quelques pièges bien placés le long des murs, des trous bouchés, et ça suffit parfois. Pour des rats, plusieurs étages ou un immeuble, les produits du commerce font surtout perdre du temps. Et un appât posé en vrac peut tuer le chien du voisin.
+## Et si vous êtes locataire ?
+C'est en principe au propriétaire de payer, parce qu'il doit louer un logement sans nuisibles. [Je vous explique tout ici](/blog/nuisibles-location-qui-paie/), avec un message à lui envoyer.
 ## Questions fréquentes
-### Le devis est-il payant ?
-Non. Il est gratuit et sans engagement, comme le déplacement.
-### Payez-vous plus cher la nuit ou le week-end ?
-Le prix vous est annoncé avant l'intervention, quelle que soit l'heure. Vous décidez ensuite.
+### Le devis est payant ?
+Non. Il est gratuit et ne vous engage à rien, comme le déplacement.
+### C'est plus cher la nuit ou le week-end ?
+Je vous donne le prix avant de venir, quelle que soit l'heure. Vous décidez ensuite.
 ### Combien coûte un contrat pour un immeuble ou un restaurant ?
-Il dépend du site et du nombre de passages. Je fais un devis gratuit après une visite. [Voir l'offre professionnelle](/professionnels/).
+Ça dépend du site et du nombre de passages. Je viens voir, et je vous fais un devis gratuit. [Voir la page professionnels](/professionnels/).

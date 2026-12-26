@@ -19,20 +19,6 @@
     if (b) b.focus(); else if (menu.classList.contains('ouvert')) { burger.click(); burger.focus(); }
   });
 
-  // Accueil : le panneau reprend le nuisible survolé
-  var pan = d.querySelector('.heros .panneau'), plaque = d.querySelector('.heros .panonceau');
-  if (pan && window.matchMedia('(hover:hover)').matches) {
-    var mot = pan.firstElementChild, depart = [mot.textContent, plaque.textContent];
-    var ecrire = function (a, b) {
-      if (mot.textContent === a) return;
-      mot.textContent = a; plaque.textContent = b; pan.classList.remove('trace'); void pan.offsetWidth; pan.classList.add('trace');
-    };
-    tous('.choix a[data-n]').forEach(function (a) {
-      ['mouseenter', 'focus'].forEach(function (ev) { a.addEventListener(ev, function () { ecrire(a.dataset.n, a.dataset.p); }); });
-    });
-    d.querySelector('.choix ul').addEventListener('mouseleave', function () { ecrire(depart[0], depart[1]); });
-  }
-
   // Formulaires (Formspree)
   tous('form[data-envoi]').forEach(function (f) {
     var bloc = f.parentNode, ok = bloc.querySelector('.ok'), ko = bloc.querySelector('.ko'), bt = f.querySelector('button[type=submit]'), txt = bt.textContent;

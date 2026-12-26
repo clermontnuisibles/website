@@ -5,23 +5,23 @@ nom: Royat
 prep: à
 voisins: chamalieres ceyrat clermont-ferrand
 nuisibles: punaises-de-lit souris guepes frelons-asiatiques fouines
-chapo: Une ville de cure voit passer des centaines de valises. À Royat, la vigilance porte d'abord sur les punaises de lit dans les meublés, puis sur les rongeurs des maisons proches des bois.
+chapo: Avec les curistes, il passe des centaines de valises à Royat. Dans les meublés, méfiez-vous d'abord des punaises de lit. Dans les maisons près des bois, ce sont plutôt les rongeurs.
 ---
-## Meublés, hôtels, chambres d'hôtes : le contrôle en deux minutes
-Entre deux curistes, vous avez peu de temps. Voici l'essentiel, à faire avec une lampe à chaque changement de voyageur.
-1. Soulevez le drap aux quatre angles et regardez les coutures du matelas
-2. Passez la lampe sur la tête de lit et le mur derrière
+## Vous louez à des curistes ? Deux minutes avec une lampe
+À chaque changement de voyageur :
+1. Soulevez le drap aux quatre coins et regardez les coutures du matelas
+2. Éclairez la tête de lit et le mur derrière
 3. Regardez le porte-bagages et le dessous du fauteuil
 4. Cherchez des points noirs qui bavent quand on les mouille
-Un doute ? Envoyez-moi une photo avant de bloquer votre planning. Si c'est confirmé, je peux intervenir dans la journée, puis revenir 10 à 15 jours plus tard. Vous recevez un rapport daté, utile auprès de la plateforme et du voyageur. [Voir l'offre pour les hébergements](/professionnels/hotels-hebergements/).
-## Dératisation à Royat : la Tiretaine et les murs de pierre
-La rivière traverse la ville dans une vallée étroite, bordée de vieux murs, de moulins et de caves creusées dans la roche. Les rongeurs y circulent à couvert. Les entrées que je recommande de vérifier sont les soupiraux, les vieux conduits et les pieds de mur envahis par le lierre.
-## Au-dessus de la ville, la forêt
-Vers Charade et le puy Chateix, les maisons touchent les bois. Fouines, loirs et mulots y cherchent un abri dès l'automne. Une branche à moins de deux mètres du toit leur sert de pont. Attention : les règles ont changé en 2026 pour la fouine. [Tout est expliqué ici](/fouines/).
+Si vous hésitez, envoyez-moi une photo avant de bloquer votre planning. Si c'est bien ça, je peux venir dans la journée, puis revenir 10 à 15 jours plus tard. Vous avez un rapport daté, à montrer à la plateforme ou au voyageur. [Voir la page hôtels et meublés](/professionnels/hotels-hebergements/).
+## Dératisation à Royat : la Tiretaine et les vieux murs
+La rivière passe dans une vallée étroite, entre des murs de pierre, d'anciens moulins et des caves creusées dans la roche. Les rongeurs y circulent sans qu'on les voie. Chez vous, vérifiez les soupiraux, les vieux conduits et les pieds de mur couverts de lierre.
+## Vers Charade et le puy Chateix
+Là-haut, les maisons touchent les bois. Les fouines, les loirs et les mulots cherchent un abri dès l'automne, et une branche à moins de deux mètres du toit leur suffit pour monter. Pour la fouine, les règles ont changé en 2026. [Je vous explique ici](/fouines/).
 ## Questions fréquentes
-### Intervenez-vous pendant la saison thermale ?
-Oui, y compris le week-end. Je peux traiter une chambre pendant que le reste de l'établissement fonctionne.
-### Faut-il fermer toute la résidence pour des punaises ?
-Rarement. On bloque le logement touché, on contrôle les logements voisins, puis on traite ceux qui le nécessitent.
+### Vous venez pendant la saison des cures ?
+Oui, le week-end aussi. Je peux traiter une chambre pendant que le reste continue de tourner.
+### Il faut fermer toute la résidence pour des punaises ?
+Rarement. On bloque le logement touché, on contrôle ceux d'à côté, et on traite ceux qui en ont besoin.
 ### Combien ça coûte ?
 À partir de 120 € TTC pour les punaises de lit et 90 € TTC pour les rongeurs. Le déplacement est gratuit.

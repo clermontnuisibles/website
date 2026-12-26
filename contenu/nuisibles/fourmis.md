@@ -8,40 +8,30 @@ panneau: Fourmis
 service: Traitement des fourmis
 picto: fourmi
 voisins: cafards puces mites termites
-chapo: Une file de fourmis dans la cuisine mène toujours quelque part. Je remonte la piste et je traite la colonie, pas seulement celles que vous voyez.
+chapo: Vous en écrasez dix, il en revient cent. C'est que la colonie est ailleurs, sous une dalle ou dans un mur. Je cherche le nid, et je m'occupe de toutes les autres.
+jour: oui
 ---
-## L'essentiel
-- Prix : Sur devis gratuit, déplacement gratuit
-- Délai : Dans la journée, 7j/7
-- Méthode : Appât en gel que les ouvrières rapportent au nid
-- Effet : Le trafic baisse en quelques jours
-- Saison : D'avril à août, surtout en mai et en juin
-## Reconnaître la fourmi, c'est la moitié du travail
-| Fourmi | Indice | Pourquoi ça change tout |
-| Noire des jardins | 3 à 5 mm, vient de dehors, aime le sucre | Le nid est sous une dalle, une terrasse ou un mur. Le gel suffit souvent |
-| Charpentière | 6 à 14 mm, sciure fine près d'une poutre | Elle creuse un bois déjà humide. Il faut trouver la fuite |
-| Pharaon | 2 mm, jaune, présente toute l'année dans un immeuble chauffé | Un insecticide en bombe coupe la colonie en plusieurs. À ne jamais pulvériser |
-| Fourmi volante | Un vol massif, une journée d'été | C'est l'essaimage. Le nid est tout près, mais il n'y a pas d'urgence |
-Dans le doute, posez une fourmi sur un ruban adhésif et envoyez-moi la photo.
+## Ne les écrasez pas tout de suite
+Ça paraît bizarre, mais j'ai besoin de la file. C'est elle qui me mène au nid. Avant que je vienne :
+- ne pulvérisez rien dessus
+- rangez le sucre, le miel et les croquettes dans des boîtes fermées
+- notez l'heure et l'endroit où il y en a le plus
+Le vinaigre et la craie effacent leur trace pendant quelques heures. C'est pratique pour dégager un plan de travail, mais le nid reste là.
+## Quelle fourmi avez-vous ?
+- **La noire des jardins :** 3 à 5 mm, elle vient de dehors et aime le sucre. Le nid est sous une dalle, une terrasse ou un mur. C'est la plus courante.
+- **La charpentière :** 6 à 14 mm, avec un peu de sciure près d'une poutre. Elle creuse un bois déjà humide, donc il y a peut-être une fuite à trouver.
+- **La fourmi pharaon :** 2 mm, jaune, toute l'année dans un immeuble chauffé. N'utilisez surtout pas de bombe : ça coupe la colonie en plusieurs, et vous en avez partout.
+- **Les fourmis volantes :** un grand vol, une journée d'été. Le nid est tout près, mais il n'y a pas d'urgence.
+Si vous ne savez pas, collez-en une sur du ruban adhésif et envoyez-moi la photo.
+## Ce que je fais
+Je pars du placard et je remonte la file jusqu'à la fissure, puis dehors. Je pose un gel sur le trajet : les ouvrières le mangent et le partagent avec la reine et les larves. Si je peux atteindre le nid, sous une terrasse par exemple, je le traite aussi. Vous en voyez moins en quelques jours. Pour une grosse colonie sous une dalle, comptez une à deux semaines.
+À la fin, je vous montre les fissures à reboucher. Et ne nettoyez pas les points de gel tout de suite.
 ## Pourquoi elles reviennent chaque printemps
-La colonie passe l'hiver au ralenti sous la maison, puis envoie des éclaireuses dès que le sol se réchauffe. Celle qui trouve du sucre laisse une trace odorante, et toutes les autres la suivent. Sur mes passages de 2026 pour des fourmis, plus de la moitié ont eu lieu en mai et en juin. Traiter au premier défilé évite de le faire en plein été.
-## Comment je traite
-1. **Je suis la piste,** du placard jusqu'à la fissure, puis dehors.
-2. **Je pose un gel** sur le trajet. Les ouvrières le mangent et le partagent avec la reine et les larves.
-3. **Je traite l'entrée du nid** quand elle est accessible, sous une terrasse par exemple.
-4. **Je contrôle** que le trafic s'arrête et je vous montre les fissures à reboucher.
-## Avant mon passage
-- N'écrasez pas la file et ne pulvérisez rien dessus : il me faut la piste vivante
-- Rangez le sucre, le miel et les croquettes dans des boîtes fermées
-- Notez l'heure et l'endroit où elles sont les plus nombreuses
-- Après le passage, ne nettoyez pas les points de gel pendant quelques jours
-Le vinaigre et la craie effacent la trace quelques heures. Ils sont utiles pour dégager un plan de travail, pas pour régler le problème.
+Elles passent l'hiver au ralenti sous la maison et envoient des éclaireuses dès que le sol se réchauffe. Celle qui trouve du sucre laisse une odeur, et toutes les autres la suivent. En 2026, plus de la moitié de mes passages pour des fourmis ont eu lieu en mai et en juin. Si vous m'appelez à la première file, c'est plus vite réglé.
 ## Questions fréquentes
-### Combien coûte un traitement contre les fourmis ?
-Le prix dépend de l'espèce, de l'accès au nid et de la surface. Le devis et le déplacement sont gratuits. Décrivez-moi la situation, je vous donne un ordre de prix par téléphone.
-### Combien de temps faut-il pour ne plus en voir ?
-Le trafic baisse en quelques jours. Une grosse colonie installée sous une dalle peut demander une à deux semaines.
-### Le gel est-il dangereux pour mon chat ?
-Je le place dans les fissures et hors de portée. La quantité utilisée est très faible.
-### Les fourmis abîment-elles la maison ?
-Les fourmis des jardins, très rarement. Les charpentières creusent un bois humide : leur présence doit surtout vous faire chercher une infiltration.
+### Combien ça coûte ?
+Ça dépend de la fourmi, de l'accès au nid et de la surface. Décrivez-moi la situation au téléphone, je vous donne un ordre de prix.
+### Le gel est dangereux pour mon chat ?
+Je le mets dans les fissures, hors de portée, et il y en a très peu.
+### Elles abîment la maison ?
+Celles du jardin, très rarement. Les charpentières creusent un bois humide : leur présence doit surtout vous faire chercher une infiltration.

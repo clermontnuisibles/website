@@ -24,6 +24,8 @@ Après une modification :
 python3 scripts/build.py
 ```
 
+Dans `contenu/pages/accueil.md`, changez les mots mais gardez les neuf parties dans le même ordre : la page est construite à partir de cet ordre.
+
 Puis envoyez `contenu/` et `src/` ensemble sur `main`. Le site est à jour une à deux minutes plus tard.
 
 ## Ajouter un article

@@ -5,42 +5,42 @@ description: Punaises de lit 31 %, rongeurs 25 %, guêpes et frelons 18 % : ce q
 date: 2026-12-26
 maj: 2026-12-26
 nuisibles: punaises-de-lit rats guepes cafards
-chapo: Quels nuisibles touchent vraiment le département, et à quel moment ? J'ai repris mon registre, ligne par ligne, de mars à décembre 2026. Voici ce qu'il dit.
+chapo: Quels nuisibles embêtent vraiment les gens d'ici, et à quel moment ? J'ai repris mon registre, ligne par ligne, de mars à décembre 2026. Voilà ce que ça donne.
 ---
-## À retenir
-- Les punaises de lit arrivent en tête, avec 31 % des passages, devant les rats et les souris (25 %).
+## En trois lignes
+- Les punaises de lit arrivent en tête, avec 31 % de mes passages, devant les rats et les souris (25 %).
 - Un nid de guêpes ou de frelons sur deux est traité en juin ou en juillet.
-- En novembre et en décembre, plus d'un passage sur deux concerne les rongeurs.
+- En novembre et en décembre, plus d'un passage sur deux, c'est pour des rongeurs.
 ## Le classement de l'année
 {{barres}}
-« Autres nuisibles » regroupe les mites et les anthrènes, les puces, les insectes du bois, les fouines, les pigeons et les mouches.
-## Quand ça arrive, mois par mois
-Le tableau montre comment les passages pour un même nuisible se répartissent dans l'année. Lecture : sur 100 passages pour des guêpes ou des frelons, 28 ont eu lieu en juin.
+Dans « Autres nuisibles », j'ai mis les mites et les anthrènes, les puces, les insectes du bois, les fouines, les pigeons et les mouches.
+## Mois par mois
+Pour chaque nuisible, le tableau montre à quel moment de l'année je suis passé. Par exemple, sur 100 passages pour des guêpes ou des frelons, 28 ont eu lieu en juin.
 | Nuisible | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc. |
 | Punaises de lit | 2 % | 6 % | 15 % | 15 % | 19 % | 19 % | 16 % | 3 % | 4 % |
 | Rats et souris | 9 % | 12 % | 7 % | 11 % | 9 % | 15 % | 9 % | 9 % | 16 % |
 | Guêpes et frelons | 4 % | 15 % | 28 % | 22 % | 13 % | 9 % | 2 % | 2 % | 4 % |
 | Fourmis | 12 % | 28 % | 28 % | 20 % | 4 % | 4 % | 4 % | 0 % | 0 % |
 | Cafards | 0 % | 4 % | 17 % | 22 % | 22 % | 17 % | 9 % | 9 % | 0 % |
-Mars, qui ne compte que quelques jours d'activité, n'est pas affiché. Les totaux peuvent donc être un peu inférieurs à 100 %.
-## Ce que j'en retiens
-**Les punaises de lit suivent les valises.** Elles montent en juin, culminent en août et en septembre, et restent hautes en octobre. Ce sont les mois des vacances, puis des emménagements d'étudiants. C'est là qu'un contrôle de la literie est le plus utile.
-**Les rongeurs ne sont pas qu'un problème d'hiver.** Ils sont présents toute l'année, avec deux poussées : septembre, après les récoltes, et décembre, avec le froid.
-**Les guêpes se jouent en mai.** Un nid repéré tôt est petit. En juin et en juillet, tout le monde appelle en même temps.
-**Les fourmis annoncent le printemps.** Plus de la moitié des passages ont lieu en mai et en juin, puis le sujet disparaît presque.
-## Votre calendrier de prévention
-| Mois | Le geste utile |
-| Avril et mai | Regarder les avant-toits et les coffres de volets, reboucher les fissures de terrasse |
-| Juin à août | Inspecter la literie au retour de voyage, vider l'eau stagnante chaque semaine |
-| Septembre | Poser un joint sous la porte de garage, vérifier les grilles de vide sanitaire |
-| Octobre | Lever les yeux : les nids de frelons deviennent visibles |
-| Novembre à février | Écouter les combles, contrôler la cave, ranger graines et croquettes |
-## Comment ces chiffres sont calculés
-Ils viennent du registre d'interventions de Clermont Nuisibles, de fin mars au 26 décembre 2026, pour Clermont-Ferrand et le Puy-de-Dôme. Chaque passage compte pour un, y compris les seconds passages, qui sont fréquents pour les punaises de lit. Les lignes sans nuisible indiqué sont écartées. Aucune donnée de client n'est utilisée.
-Ces chiffres décrivent l'activité d'une seule entreprise. Ils donnent une tendance locale, pas une statistique officielle du département.
-Vous êtes journaliste, élu ou bailleur ? Vous pouvez reprendre ces données en citant « Clermont Nuisibles, baromètre 2026 » avec un lien vers cette page.
+Mars ne compte que quelques jours de travail, je ne l'ai pas affiché. C'est pour ça que certains totaux sont un peu en dessous de 100 %.
+## Ce que je remarque
+**Les punaises de lit voyagent avec les valises.** Il y en a de plus en plus à partir de juin, le plus en août et en septembre, et encore beaucoup en octobre. Ce sont les vacances, puis les étudiants qui emménagent. Regardez votre lit à ces moments-là.
+**Les rongeurs, c'est toute l'année.** Avec deux gros moments : septembre, après les récoltes, et décembre, avec le froid.
+**Pour les guêpes, regardez en mai.** Un nid trouvé tôt est petit. En juin et en juillet, tout le monde appelle en même temps.
+**Les fourmis, c'est le printemps.** Plus de la moitié de mes passages ont lieu en mai et en juin, et après, presque plus rien.
+## Ce que vous pouvez faire, et quand
+| Quand | Quoi |
+| Avril et mai | Regarder les avant-toits et les volets roulants, reboucher les fissures de la terrasse |
+| Juin à août | Regarder le lit en rentrant de voyage, vider l'eau qui stagne chaque semaine |
+| Septembre | Mettre un joint sous la porte du garage, vérifier les grilles du vide sanitaire |
+| Octobre | Lever les yeux : on voit enfin les nids de frelons |
+| Novembre à février | Écouter les combles, passer à la cave, ranger les graines et les croquettes |
+## Comment j'ai compté
+Les chiffres viennent du registre d'interventions de Clermont Nuisibles, de fin mars au 26 décembre 2026, pour Clermont-Ferrand et le Puy-de-Dôme. Chaque passage compte pour un, y compris les seconds passages, qui sont fréquents pour les punaises de lit. J'ai laissé de côté les lignes où le nuisible n'était pas noté. Aucune donnée de client n'est utilisée.
+Ce sont les chiffres d'une seule entreprise. Ils donnent une idée de ce qui se passe ici, pas une statistique officielle du département.
+Vous êtes journaliste, élu ou bailleur ? Vous pouvez reprendre ces chiffres en citant « Clermont Nuisibles, baromètre 2026 » avec un lien vers cette page.
 ## Questions fréquentes
 ### Quel est le nuisible le plus fréquent dans le Puy-de-Dôme ?
 Dans mon registre 2026, ce sont les punaises de lit, avec 31 % des passages, devant les rats et les souris (25 %) et les guêpes et frelons (18 %).
-### À quelle période y a-t-il le plus de rats et de souris ?
-En septembre et en décembre. En novembre et en décembre, plus d'un de mes passages sur deux concerne les rongeurs.
+### Quand y a-t-il le plus de rats et de souris ?
+En septembre et en décembre. En novembre et en décembre, plus d'un de mes passages sur deux, c'est pour des rongeurs.

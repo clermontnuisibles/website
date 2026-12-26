@@ -8,40 +8,28 @@ panneau: Lépismes
 service: Traitement des poissons d'argent
 picto: lepisme
 voisins: cloportes mites araignees cafards
-chapo: Gris argenté, rapide, il file dès que vous allumez la salle de bains. Il est inoffensif pour vous, moins pour vos livres, vos papiers peints et vos cartons d'archives.
+chapo: Vous allumez la salle de bains et une petite bête argentée file sous la plinthe ? Elle ne vous fera rien. Vos livres, votre papier peint et vos cartons, eux, risquent un peu plus.
 ---
-## L'essentiel
-- Prix : Sur devis gratuit, déplacement gratuit
-- Danger : Aucun pour la santé. Il ronge le papier, la colle et l'amidon
-- Méthode : Traitement des fentes et des plinthes, puis baisse de l'humidité
-- Patience : Il vit plusieurs années et pond peu, l'effet est progressif
-- Aussi pour : Archives, bibliothèques, musées, hôtels
-## Le petit et le grand
-Il en existe deux dans nos logements, et on les confond souvent.
-| | Poisson d'argent commun | Grand lépisme gris |
-| Taille | Environ 1 cm | Jusqu'à 1,5 ou 2 cm |
-| Aspect | Argenté, lisse | Gris, poilu, longs filaments à l'arrière |
-| Où | Pièces humides : salle de bains, buanderie | Toutes les pièces, même sèches, souvent dans des logements récents |
-| La clé | Baisser l'humidité | Traiter les fentes et surveiller les cartons |
-Si vous en voyez dans un salon sec d'un immeuble neuf, c'est sans doute le second. Aérer ne suffira pas.
-## Ce qu'il mange
-De la colle de papier peint, des reliures, des photos, du carton, des miettes, des poussières et parfois des vêtements en coton amidonné. Les dégâts sont des surfaces grattées, irrégulières, sans trous nets. Des trous ronds dans un livre viennent plutôt d'un petit coléoptère.
-## Comment je traite
-1. **Je pose des pièges collants** le long des plinthes pour savoir combien ils sont et d'où ils viennent.
-2. **Je traite les cachettes :** joints de plinthes, passages de tuyaux, dessous de meubles, gaines.
-3. **Je mesure l'humidité** et je vous montre ce qui l'entretient.
-4. **Je relève les pièges** pour vérifier que la population baisse vraiment.
-## Ce qui dépend de vous
-- Laissez la porte de la salle de bains ouverte après la douche et vérifiez que la ventilation aspire une feuille de papier
-- Ne posez pas de cartons au sol : préférez des caisses en plastique fermées
+## Il y en a deux, et on les confond
+Le poisson d'argent ordinaire fait environ 1 cm. Il est argenté et lisse, et il vit dans les pièces humides : la salle de bains, la buanderie. En baissant l'humidité, on règle une bonne partie du problème.
+Le grand lépisme gris fait jusqu'à 1,5 ou 2 cm. Il est gris, poilu, avec de longs filaments à l'arrière, et il vit partout, même au sec, souvent dans des logements récents. Si vous en voyez dans le salon d'un immeuble neuf, c'est sans doute lui, et aérer ne suffira pas.
+## Ce qu'ils mangent
+La colle du papier peint, les reliures, les photos, le carton, les miettes, la poussière, parfois un vêtement en coton amidonné. Ils grattent la surface, sans faire de trou net. Des trous bien ronds dans un livre viennent plutôt d'un petit coléoptère.
+## Ce que je fais
+Je pose des pièges collants le long des plinthes pour savoir combien ils sont et d'où ils viennent. Je traite les joints, les passages de tuyaux, le dessous des meubles, les gaines. Je mesure l'humidité et je vous montre ce qui l'entretient. Puis je relève les pièges pour vérifier que ça baisse vraiment.
+Il faut un peu de patience : ils vivent plusieurs années et se reproduisent lentement, donc ils disparaissent lentement aussi. Comptez plusieurs semaines.
+## Ce que vous pouvez faire
+- Laissez la porte de la salle de bains ouverte après la douche
+- Collez une feuille de papier sur la bouche de ventilation : si elle ne tient pas, la ventilation n'aspire plus
+- Mettez vos papiers dans des caisses en plastique fermées plutôt que dans des cartons au sol
 - Refaites les joints noircis au pied de la baignoire
-- Décollez les meubles des murs froids de quelques centimètres
+- Écartez un peu les meubles des murs froids
 ## Questions fréquentes
-### Combien coûte un traitement contre les poissons d'argent ?
-Le prix dépend de la surface et du nombre de pièces touchées. Le devis et le déplacement sont gratuits.
-### Est-ce un signe de saleté ?
-Non. C'est un signe d'humidité, ou simplement la présence de l'espèce dans l'immeuble.
-### En combien de temps disparaissent-ils ?
-Comptez plusieurs semaines. Ils se développent lentement, donc ils disparaissent lentement aussi.
-### Montent-ils par les canalisations ?
-Pas par l'eau. Ils passent par le trou autour du tuyau, qu'il suffit souvent de reboucher.
+### Combien ça coûte ?
+Ça dépend de la surface et du nombre de pièces. Le devis et le déplacement sont gratuits.
+### C'est un signe de saleté ?
+Non. C'est un signe d'humidité, ou simplement que l'espèce est dans l'immeuble.
+### Ils montent par les canalisations ?
+Pas par l'eau. Ils passent par le trou autour du tuyau, et il suffit souvent de le reboucher.
+### Vous intervenez pour des archives ou une bibliothèque ?
+Oui, et aussi pour les hôtels. On fait le point sur ce qu'il faut protéger avant de traiter.

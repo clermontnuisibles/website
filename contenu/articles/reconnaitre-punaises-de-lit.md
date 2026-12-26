@@ -7,52 +7,43 @@ maj: 2026-12-26
 photo: punaises-tissu
 legende: Punaises adultes, jeunes et traces noires, photographiées lors d'une intervention.
 nuisibles: punaises-de-lit puces mites
-chapo: Des boutons au réveil ne suffisent pas. Prenez une lampe, dix minutes, et cherchez ces six indices. Les photos viennent de mes interventions.
+chapo: Des boutons au réveil, ça ne prouve rien. Prenez dix minutes et la lampe de votre téléphone, et cherchez ces six indices. Les photos viennent de mes interventions.
 ---
-## À retenir
-- Les piqûres seules ne prouvent rien : il faut un insecte, une mue ou des points noirs.
-- Commencez par les coutures du matelas, le sommier et la tête de lit.
-- Ne changez pas de chambre et n'utilisez pas de fumigène.
-## Les six indices, du plus fréquent au plus sûr
-1. **Des piqûres groupées ou en ligne,** apparues la nuit, sur les bras, le cou ou les jambes. Indice faible : d'autres insectes font pareil, et certaines personnes ne réagissent pas du tout.
-2. **De petites taches de sang** sur les draps ou l'oreiller. Indice moyen.
-3. **Des points noirs,** comme des coups de feutre fin, sur le bois ou le tissu. Ils bavent quand on les mouille. Indice fort.
-4. **Des mues,** petites peaux vides et translucides, dans les coutures. Indice très fort.
-5. **Des œufs blancs,** d'un millimètre, collés dans un pli ou une vis. Indice très fort.
-6. **L'insecte lui-même,** brun, plat, de la taille d'un pépin de pomme. Preuve.
-![Points noirs sur le bois d'un lit : ce sont des déjections de punaises.](punaises-bois)
-## Où chercher, dans l'ordre
-| Priorité | Endroit | Le détail à ne pas rater |
-| 1 | Matelas | Sous l'étiquette et le long du passepoil, côté tête |
-| 2 | Sommier | Trous de vis, agrafes, dessous du tissu |
-| 3 | Tête de lit | L'arrière, à décrocher si possible |
-| 4 | Autour du lit | Plinthes, prises, cadres, rideaux |
-| 5 | Canapé et fauteuil | Coutures, fermeture éclair, dessous |
-![Punaises installées dans la couture d'un fauteuil : le lit n'est pas toujours le seul foyer.](punaises-fauteuil)
+## Les six indices, du moins sûr au plus sûr
+1. **Des piqûres groupées ou en ligne,** apparues la nuit, sur les bras, le cou ou les jambes. Ça ne suffit pas : d'autres insectes font pareil, et certaines personnes n'ont aucune réaction.
+2. **Des petites taches de sang** sur les draps ou l'oreiller. C'est un début.
+3. **Des points noirs,** comme des coups de feutre fin, sur le bois ou le tissu. Ils bavent quand on les mouille. Là, c'est sérieux.
+4. **Des petites peaux vides,** presque transparentes, dans les coutures. Il n'y a presque plus de doute.
+5. **Des œufs blancs,** d'un millimètre, collés dans un pli ou une vis. Pareil.
+6. **L'insecte,** brun, plat, de la taille d'un pépin de pomme. Là, c'est sûr.
+![Les points noirs, ce sont leurs crottes. Ici sur le bois d'un lit, chez un client.](punaises-bois)
+## Où regarder, dans l'ordre
+1. **Le matelas :** sous l'étiquette et le long du passepoil, côté tête
+2. **Le sommier :** les trous de vis, les agrafes, le dessous du tissu
+3. **La tête de lit :** l'arrière, à décrocher si vous pouvez
+4. **Autour du lit :** les plinthes, les prises, les cadres, les rideaux
+5. **Le canapé et le fauteuil :** les coutures, la fermeture éclair, le dessous
+![Celles-là étaient dans la couture d'un fauteuil. Il n'y a pas que le lit.](punaises-fauteuil)
 Glissez une carte rigide dans les fentes et regardez ce qu'elle ramène.
 ## On les confond souvent avec
-- **L'anthrène,** petit coléoptère rond, dont la larve velue laisse des peaux dans les tapis. Elle ne pique pas.
+- **L'anthrène,** un petit coléoptère rond. Sa larve velue laisse des peaux dans les tapis, mais elle ne pique pas.
 - **La puce,** qui saute et pique surtout les chevilles.
-- **Le pou des livres,** minuscule et pâle, dans les pièces humides. Inoffensif.
+- **Le pou des livres,** minuscule et pâle, dans les pièces humides. Il ne fait rien.
 - **La jeune blatte,** plus allongée, avec de longues antennes, plutôt en cuisine.
-## Vous avez trouvé : les cinq gestes du premier jour
-1. Photographiez, avec une pièce de monnaie à côté
-2. Restez dans la même chambre
+## Vous en avez trouvé une
+1. Prenez-la en photo, avec une pièce de monnaie à côté
+2. Restez dormir dans la même chambre
 3. Lavez le linge à 60 °C et fermez-le dans des sacs propres
 4. Prévenez votre propriétaire ou votre syndic par écrit
-5. Faites confirmer avant de jeter quoi que ce soit
-## Ce qu'il ne faut pas faire
-- Vaporiser une bombe ou un fumigène : les punaises fuient chez les voisins
-- Déplacer les meubles d'une pièce à l'autre
-- Descendre le matelas dans la rue
-- Attendre : elles ne partent jamais d'elles-mêmes
+5. Ne jetez rien avant d'être sûr
+Et surtout, pas de bombe ni de fumigène : elles partent chez les voisins. Ne changez pas les meubles de pièce, et ne descendez pas le matelas dans la rue. Attendre ne sert à rien non plus, elles ne partent jamais toutes seules.
 ## Questions fréquentes
-### Peut-on avoir des punaises sans être piqué ?
-Oui. Beaucoup de personnes n'ont aucune réaction visible. Dans un couple, il est courant qu'un seul ait des boutons.
-### Un chien détecteur est-il utile ?
-Il peut aider dans un hôtel ou un immeuble entier. Pour une chambre, une inspection à la lampe suffit le plus souvent.
+### On peut avoir des punaises sans être piqué ?
+Oui. Beaucoup de gens n'ont aucune marque. Dans un couple, il arrive souvent qu'un seul ait des boutons.
+### Un chien détecteur, c'est utile ?
+Pour un hôtel ou un immeuble entier, ça peut aider. Pour une chambre, une lampe suffit le plus souvent.
 ### Et si je ne trouve rien ?
-Posez des pièges sous les pieds du lit pendant deux semaines, ou demandez-moi un contrôle. Si je ne trouve rien, je vous le dis.
+Posez des pièges sous les pieds du lit pendant deux semaines, ou demandez-moi de venir voir. Si je ne trouve rien, je vous le dis.
 ## Sources
 - [Punaises de lit, les bons réflexes, ARS Auvergne-Rhône-Alpes](https://www.auvergne-rhone-alpes.ars.sante.fr/media/132560/download)
 - [Punaises de lit : l'État vous accompagne, ministère de la Transition écologique](https://www.ecologie.gouv.fr/punaises-lit-letat-vous-accompagne)

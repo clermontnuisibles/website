@@ -78,11 +78,11 @@ def panneau(nom, fin=False, grand=True, trace=False):
 
 
 def scene(nom, plaque, fin, pic=None, photo=None, legende=None):
-    s = f'{panneau(nom, fin)}<span class="panonceau">{typo(e(plaque))}</span>'
+    """Une vraie photo quand il y en a une, sinon le panneau routier devant Clermont."""
     if photo:
-        return (f'<figure class="scene photo"><div class="cadre">{img(photo, "(min-width:900px) 500px, 100vw", True)}'
-                f'<div class="support" aria-hidden="true">{s}</div></div>'
-                + (f"<figcaption>{typo(e(legende))}</figcaption>" if legende else "") + "</figure>")
+        haut = ' class="haute"' if PHOTOS[photo]["h"] > PHOTOS[photo]["w"] else ""
+        return f'<figure{haut}>{img(photo, "(min-width:900px) 500px, 100vw", True)}' + (f"<figcaption>{typo(e(legende))}</figcaption>" if legende else "") + "</figure>"
+    s = f'{panneau(nom, fin)}<span class="panonceau">{typo(e(plaque))}</span>'
     return f'<div class="scene" aria-hidden="true"><div class="support">{picto(pic, "perche") if pic else ""}{s}</div></div>'
 
 
@@ -156,12 +156,7 @@ def corps(t):
             continue
         titre = part.split("\n", 1)[0][3:].strip() if part.startswith("## ") else ""
         reste = part.split("\n", 1)[1] if titre and "\n" in part else part
-        if titre == "L'essentiel":
-            r = [x[2:].split(" : ", 1) for x in reste.strip().split("\n") if x.startswith("- ")]
-            h += '<div class="essentiel"><h2>L\'essentiel</h2><dl>' + "".join(f"<div><dt>{ligne(a)}</dt><dd>{ligne(b)}</dd></div>" for a, b in r) + "</dl></div>"
-        elif titre == "À retenir":
-            h += f'<div class="essentiel"><h2>À retenir</h2>{blocs(reste)}</div>'
-        elif titre == "Questions fréquentes":
+        if titre == "Questions fréquentes":
             q = [x.split("\n", 1) for x in re.split(r"(?m)^### ", reste) if x.strip()]
             h += '<h2 id="questions">Questions fréquentes</h2>'
             for a, b in q:
@@ -347,7 +342,8 @@ ESTIM = typo('<div class="est" data-est><div><fieldset><legend>Quel nuisible ?</
 LISTE_N = '<div class="familles">' + "".join(f"<div><h3>{f}</h3><ul>" + "".join(f'<li><a href="{n["url"]}">{picto(n["picto"])}<span>{n["nom"]}</span>' + (f'<small>dès {n["prix"]} €</small>' if n.get("prix") else "") + "</a></li>" for n in l) + "</ul></div>" for f, l in FAM) + "</div>"
 PLAQUES = '<ul class="plaques">' + "".join(f'<li><a href="{k["url"]}">{panneau(k["nom"], grand=False)}</a></li>' for k in COM) + "</ul>"
 AVERTI = '<p>Avis laissés sur Google par des clients, recopiés sans leur nom. Seules les fautes de frappe sont corrigées, et les coupes sont signalées par […].</p>'
-APPEL = lambda t, x: f'<section class="s volvic"><div class="large duo"><div><h2>{typo(t)}</h2><p class="chapo">{typo(x)}</p><div class="actions">{B_TEL}</div></div>{F_RAPPEL}</div></section>'
+VISAGE = '<img class="rond" src="/images/photos/evan-visage-240.webp" width="240" height="240" alt="Evan Penaranda" loading="lazy" decoding="async">'
+APPEL = lambda t, x: f'<section class="s volvic"><div class="large duo"><div>{VISAGE}<h2>{typo(t)}</h2><p class="chapo">{typo(x)}</p><div class="actions">{B_TEL}</div></div>{F_RAPPEL}</div></section>'
 COURT = {
     "avis": lambda *k: temoignages(k),
     "barres": lambda *_: '<ul class="barres">' + "".join(f'<li>{a}<i style="--v:{b}">{b} %</i></li>' for a, b in SITE["barometre"]) + "</ul>",
@@ -362,9 +358,24 @@ def liens(l, t):
 
 
 # ---------- pages ----------
-def fiche(titre, p, garantie=False):
-    return (f'<aside class="cote"><div class="fiche"><p>{titre}</p><p class="px">{p}</p>{B_TEL}{B_WA}<a class="bouton blanc" href="/contact/">Demander un devis</a>'
-            '<ul><li>Déplacement et devis gratuits</li><li>Intervention dans la journée</li><li>Joignable 24h/24, 7j/7</li>' + ("<li>Garantie 6 mois</li>" if garantie else "") + f'<li>Certifié Certibiocide</li><li><a href="{LIEN_AVIS}" rel="noopener">{ACCROCHE}</a></li></ul></div></aside>')
+def carte(titre, p, boutons, points, visage=True):
+    ph = img("evan-nid", "(min-width:900px) 330px, 100vw", alt="Evan Penaranda, en tenue, avec un nid de frelons") if visage else ""
+    return (f'<aside class="cote"><div class="fiche">{ph}'
+            f'<div><p class="qui">C\'est moi qui vous réponds.</p><p>{titre}</p><p class="px">{p}</p>{boutons}<ul>{"".join(f"<li>{x}</li>" for x in points)}</ul></div></div></aside>')
+
+
+def fiche(titre, p, garantie=False, visage=True):
+    return carte(titre, p, B_TEL + B_WA + '<a class="bouton blanc" href="/contact/">Demander un devis</a>',
+                 ["Déplacement et devis gratuits", "Je réponds 24h/24, 7j/7"] + (["Garanti 6 mois"] if garantie else []) + ["Certifié Certibiocide", f'<a href="{LIEN_AVIS}" rel="noopener">{ACCROCHE}</a>'], visage)
+
+
+def ligne_prix(n):
+    r = f'<b>À partir de {n["prix"]} € TTC,</b> déplacement et devis gratuits.' if n.get("prix") else "<b>Le devis et le déplacement sont gratuits.</b>"
+    if n.get("jour") == "oui":
+        r += " Je viens dans la journée."
+    if n.get("garantie") == "oui":
+        r += " C'est garanti 6 mois."
+    return f'<p class="tarif">{r}</p>'
 
 
 def p_nuisible(n):
@@ -372,10 +383,10 @@ def p_nuisible(n):
     fil = [("Nuisibles", "/#nuisibles"), (n["nom"], n["url"])]
     plaque = prix(n)
     vois = [N[k] for k in n["voisins"].split()]
-    m = (f'<section class="tete"><div class="large"><div>{fil_h(fil)}<h1>{typo(e(n["h1"]))}</h1><p class="chapo">{typo(ligne(n["chapo"]))}</p><div class="actions">{B_TEL}{B_WA}</div>{NOTE_AVIS}</div>'
+    m = (f'<section class="tete"><div class="large"><div>{fil_h(fil)}<h1>{typo(e(n["h1"]))}</h1><p class="chapo">{typo(ligne(n["chapo"]))}</p>{typo(ligne_prix(n))}<div class="actions">{B_TEL}{B_WA}</div>{NOTE_AVIS}</div>'
          + scene(n["panneau"], plaque, True, n["picto"], n.get("photo"), n.get("legende")) + "</div></section>"
-         f'<div class="corps"><div class="large"><article class="texte">{h}{liens(vois, "Autres nuisibles fréquents")}</article>{typo(fiche(n["service"], f'Dès {n["prix"]} € TTC' if n.get("prix") else "Sur devis gratuit", n.get("garantie") == "oui"))}</div></div>'
-         + APPEL(n.get("appel", "Un doute ? Je vous rappelle"), "Laissez votre numéro. Je vous dis si je peux intervenir, quand, et à partir de quel prix."))
+         f'<div class="corps"><div class="large"><article class="texte">{h}{liens(vois, "Autres nuisibles fréquents")}</article>{typo(fiche(n["service"], f'Dès {n["prix"]} € TTC' if n.get("prix") else "Sur devis gratuit", n.get("garantie") == "oui", n.get("photo") != "evan-nid"))}</div></div>'
+         + APPEL(n.get("appel", "Un doute ? Je vous rappelle"), "Laissez-moi votre numéro, je vous rappelle et on regarde ça ensemble."))
     ld = [ld_service(n["service"] + " à Clermont-Ferrand", n["url"], ["Clermont-Ferrand", "Puy-de-Dôme"], n.get("prix"), n["description"])]
     page(n["url"], n["titre"], n["description"], m, ld + ([ld_faq(faq)] if faq else []), fil, n["maj"])
 
@@ -391,7 +402,7 @@ def p_commune(k):
          f'<div class="corps"><div class="large"><article class="texte">{h}'
          + typo(f"<h2>Tarifs {d}</h2><p>Le déplacement et le devis sont gratuits. Le prix exact vous est donné avant l'intervention. Rats, souris et cafards sont garantis 6 mois.</p>{tab}{liens(vois, 'Communes voisines')}")
          + f'</article>{typo(fiche(f"Intervention {d}", "Dès 80 € TTC", False))}</div></div>'
-         + APPEL(f"Un nuisible {d} ?", "Laissez votre numéro, ou appelez-moi directement. C'est moi qui réponds et moi qui me déplace."))
+         + APPEL(f"Un nuisible {d} ?", "Appelez-moi, ou laissez-moi votre numéro et je vous rappelle. C'est moi qui réponds."))
     ld = [ld_service(f"Dératisation et désinsectisation {d}", k["url"], [k["nom"]], 80, k["description"])]
     page(k["url"], k["titre"], k["description"], m, ld + ([ld_faq(faq)] if faq else []), fil, k["maj"])
 
@@ -401,10 +412,11 @@ def p_pro(s):
     fil = [("Professionnels", "/professionnels/")] + ([] if s["cle"] == "index" else [(s["menu"], s["url"])])
     autres = [x for x in SEC if x is not s]
     m = (f'<section class="tete"><div class="large"><div>{fil_h(fil)}<h1>{typo(e(s["h1"]))}</h1><p class="chapo">{typo(ligne(s["chapo"]))}</p><div class="actions"><a class="bouton rouge" href="#devis-pro">Demander un devis pro</a><a class="bouton trait" href="tel:{TELI}">{ui("tel")}{TEL}</a></div>{NOTE_AVIS}</div>'
-         + scene(s["panneau"], s["plaque"], False) + "</div></section>"
+         + scene(s["panneau"], s["plaque"], False, None, s.get("photo"), s.get("legende")) + "</div></section>"
          f'<div class="corps"><div class="large"><article class="texte">{h}{liens(autres, "Votre activité")}</article>'
-         + typo(f'<aside class="cote"><div class="fiche"><p>Contrat ou intervention ponctuelle</p><p class="px">Sur devis gratuit</p><a class="bouton rouge" href="#devis-pro">Demander un devis pro</a><a class="bouton blanc" href="tel:{TELI}">{ui("tel")}{TEL}</a><ul><li>Rapport écrit à chaque passage</li><li>Passage hors ouverture possible</li><li>Un seul interlocuteur</li><li>Certifié Certibiocide</li><li>Facture avec TVA</li></ul></div></aside>')
-         + f'</div></div><section class="s volvic"><div class="large duo"><div><h2>Votre devis pro</h2><p class="chapo">{typo("Décrivez le site en deux minutes. Je vous rappelle pour préciser le besoin, puis je vous envoie un devis écrit, gratuit et sans engagement.")}</p></div>{f_pro("" if s["cle"] == "index" else s["menu"])}</div></section>')
+         + typo(carte("Sous contrat, ou juste une fois", "Devis gratuit", f'<a class="bouton rouge" href="#devis-pro">Demander un devis pro</a><a class="bouton blanc" href="tel:{TELI}">{ui("tel")}{TEL}</a>',
+                      ["Un rapport écrit à chaque passage", "Avant l'ouverture ou après la fermeture", "Certifié Certibiocide", "Facture avec TVA"], s.get("photo") != "evan-nid"))
+         + f'</div></div><section class="s volvic"><div class="large duo"><div>{VISAGE}<h2>Votre devis pro</h2><p class="chapo">{typo("Dites-moi l'essentiel, je vous rappelle pour voir le reste. Le devis est écrit, gratuit, et ne vous engage à rien.")}</p></div>{f_pro("" if s["cle"] == "index" else s["menu"])}</div></section>')
     ld = [ld_service(s["service"], s["url"], ["Clermont-Ferrand", "Puy-de-Dôme"], None, s["description"])]
     page(s["url"], s["titre"], s["description"], m, ld + ([ld_faq(faq)] if faq else []), fil, s["maj"])
 
@@ -415,10 +427,10 @@ def p_article(a):
     lies = [N[k] for k in a["nuisibles"].split()]
     haut = ' class="haute"' if a.get("photo") and PHOTOS[a["photo"]]["h"] > PHOTOS[a["photo"]]["w"] else ""
     ph = f'<figure{haut}>{img(a["photo"], "(min-width:900px) 700px, 100vw", True)}<figcaption>{typo(e(a.get("legende", "")))}</figcaption></figure>' if a.get("photo") else ""
-    sig = typo(f'<div class="signature">{img("evan-nid", "72px")}<p>Écrit par <a href="/a-propos/">Evan Penaranda</a>, technicien certifié Certibiocide, fondateur de Clermont Nuisibles.</p></div>')
+    sig = typo(f'<div class="signature">{VISAGE}<p>Écrit par <a href="/a-propos/">Evan Penaranda</a>, technicien certifié Certibiocide, fondateur de Clermont Nuisibles.</p></div>')
     m = (f'<section class="tete"><div class="large" style="grid-template-columns:1fr"><div>{fil_h(fil)}<h1 style="max-width:20ch">{typo(e(a["h1"]))}</h1><p class="chapo">{typo(ligne(a["chapo"]))}</p><p>Mis à jour le {date_fr(a["maj"])}</p></div></div></section>'
-         f'<div class="corps"><div class="large"><article class="texte">{ph}{h}{sig}{liens(lies, "Pour aller plus loin") if lies else ""}</article>{typo(fiche("Besoin d&#x27;une intervention ?", "Dès 80 € TTC"))}</div></div>'
-         + APPEL("Une question sur votre cas ?", "Décrivez-moi ce que vous voyez, je vous réponds avec un conseil clair et un prix de départ."))
+         f'<div class="corps"><div class="large"><article class="texte">{ph}{h}{sig}{liens(lies, "Pour aller plus loin") if lies else ""}</article>{typo(fiche("Besoin d&#x27;une intervention ?", "Dès 80 € TTC", visage=a.get("photo") != "evan-nid"))}</div></div>'
+         + APPEL("Une question sur votre cas ?", "Racontez-moi ce que vous voyez. Je vous dis ce que j'en pense, et à partir de combien."))
     ld = [{"@type": "Article", "headline": a["h1"], "description": a["description"], "datePublished": a["date"], "dateModified": a["maj"], "inLanguage": "fr", "mainEntityOfPage": URL + a["url"],
            "image": URL + (f'/images/photos/{a["photo"]}-800.webp' if a.get("photo") else "/images/og.jpg"),
            "author": {"@type": "Person", "@id": URL + "/#evan", "name": "Evan Penaranda", "url": URL + "/a-propos/"}, "publisher": {"@type": "Organization", "name": "Clermont Nuisibles", "logo": {"@type": "ImageObject", "url": URL + "/images/logo.webp"}}}]
@@ -428,28 +440,34 @@ def p_article(a):
 def p_simple(p, plus="", avant="", ld=()):
     h, faq = corps(p["texte"])
     fil = [(p["court"], p["url"])]
-    m = (f'<section class="tete"><div class="large" style="grid-template-columns:1fr"><div>{fil_h(fil)}<h1>{typo(e(p["h1"]))}</h1><p class="chapo">{typo(ligne(p["chapo"]))}</p></div></div></section>{avant}'
-         + (f'<div class="corps"><div class="large"><article class="texte">{h}</article>{typo(fiche("Une question ?", "Dès 80 € TTC")) if p.get("fiche") else ""}</div></div>' if h else "") + plus)
+    ph = p.get("photo")
+    m = (f'<section class="tete"><div class="large"{"" if ph else " style=" + chr(34) + "grid-template-columns:1fr" + chr(34)}><div>{fil_h(fil)}<h1>{typo(e(p["h1"]))}</h1><p class="chapo">{typo(ligne(p["chapo"]))}</p>'
+         + (f'<div class="actions">{B_TEL}{B_WA}</div>{NOTE_AVIS}</div>{scene("", "", False, None, ph, p.get("legende"))}' if ph else "</div>") + f'</div></section>{avant}'
+         + (f'<div class="corps"><div class="large"><article class="texte">{h}</article>{typo(fiche("Une question ?", "Dès 80 € TTC", visage=not ph)) if p.get("fiche") else ""}</div></div>' if h else "") + plus)
     page(p["url"], p["titre"], p["description"], m, list(ld) + ([ld_faq(faq)] if faq else []), fil, p["maj"])
 
 
 def accueil():
     a = PG["accueil"]
-    h, faq = corps(a["texte"])
-    choix = "".join(f'<li><a href="{N[k]["url"]}" data-n="{N[k]["court"]}" data-p="{prix(N[k])}">{picto(N[k]["picto"])}<span>{N[k]["court"]}<br><small>{"dès " + N[k]["prix"] + " €" if N[k].get("prix") else "sur devis"}</small></span></a></li>' for k in SITE["choix"]) + f'<li><a href="#nuisibles" data-n="Autre" data-p="Sur devis gratuit">{picto("araignee")}<span>Autre<br><small>sur devis</small></span></a></li>'
-    m = f"""<section class="heros"><div class="large"><div class="mots"><h1>{a["h1"]}</h1><p class="chapo">Rats, souris, punaises de lit, cafards, nids de guêpes ou de frelons : j'interviens dans la journée, partout dans le Puy-de-Dôme. Vous connaissez le prix avant que je commence.</p><div class="actions">{B_TEL}{B_WA}</div>{NOTE_AVIS}</div>
-<figure>{img("evan-toit", "(min-width:900px) 540px, 100vw", True)}<div class="support" aria-hidden="true">{panneau("Nuisibles", True, trace=True)}<span class="panonceau">Intervention dans la journée</span></div></figure></div></section>
-<section class="choix" aria-labelledby="t-choix"><div class="large"><h2 id="t-choix">Quel est votre problème ?</h2><ul>{choix}</ul></div></section>
-<section class="s gris" id="estimation"><div class="large"><h2>Combien ça coûte chez vous ?</h2><p class="chapo">Trois questions, un prix de départ. Sans laisser vos coordonnées.</p>{ESTIM}</div></section>
-<section class="s" id="nuisibles"><div class="large"><h2>Tous les nuisibles que je traite</h2><p class="chapo">Chaque page explique comment reconnaître le problème, ce que je fais et ce que vous pouvez faire tout de suite.</p>{LISTE_N}</div></section>
-<section class="s gris"><div class="large duo"><div><h2>Comment ça se passe</h2><ol class="etapes"><li><b>Vous m'appelez ou m'envoyez une photo</b>Je vous dis ce que c'est, quand je peux venir et à partir de quel prix.</li><li><b>Je cherche la cause sur place</b>Par où ils entrent, où ils se cachent, ce qui les attire. Je vous annonce le prix exact.</li><li><b>Je traite</b>Avec des produits professionnels et des postes fermés, adaptés aux enfants et aux animaux de la maison.</li><li><b>Je vérifie et je vous laisse un rapport</b>Un second passage est prévu quand il est utile. Rats, souris et cafards sont garantis 6 mois.</li></ol></div><figure>{img("traitement-lit")}<figcaption>Traitement d'un sommier contre les punaises de lit.</figcaption></figure></div></section>
-<section class="s volvic" id="professionnels"><div class="large"><h2>Restaurants, hôtels, syndics, mairies</h2><p class="chapo">Contrat annuel ou intervention ponctuelle, avec un rapport écrit à chaque passage pour vos contrôles et vos dossiers.</p><ul class="secteurs">{"".join(f'<li><a href="{s["url"]}">{s["menu"]}</a><p>{s["resume"]}</p></li>' for s in SEC)}</ul><div class="actions"><a class="bouton blanc" href="/professionnels/#devis-pro">Demander un devis pro</a></div></div></section>
-<section class="s" id="avis"><div class="large"><h2>{ACCROCHE}</h2>{temoignages(a["avis"].split())}{AVERTI}<div class="actions"><a class="bouton trait" href="{LIEN_AVIS}" rel="noopener">Lire tous les avis sur Google</a></div></div></section>
-<section class="s gris"><div class="large duo court"><figure>{img("evan-nid", "(min-width:900px) 440px, 100vw")}</figure><div><h2>C'est moi qui viens chez vous</h2><p class="chapo">Je m'appelle Evan Penaranda. J'ai créé Clermont Nuisibles à Clermont-Ferrand, et je travaille seul.</p><p>La personne que vous avez au téléphone est celle qui fait le diagnostic, qui traite et qui revient vérifier. Pas de centre d'appels, pas de sous-traitance.</p><p>Je suis certifié Certibiocide, le certificat obligatoire pour utiliser les produits professionnels contre les rongeurs et les insectes. Si votre problème n'a pas besoin d'intervention, je vous le dis.</p><p><a href="/a-propos/">En savoir plus sur moi</a></p></div></div></section>
-<section class="s"><div class="large duo"><div><h2>Ce qui infeste le Puy-de-Dôme en 2026</h2><p class="chapo">Voici la part de chaque nuisible dans mes passages de l'année, d'après mon registre.</p><p>En été, ce sont les nids de guêpes. De juin à octobre, les punaises de lit. En novembre et en décembre, plus d'un passage sur deux concerne les rongeurs.</p><p><a href="/blog/barometre-nuisibles-puy-de-dome-2026/">Lire le baromètre complet, mois par mois</a></p></div>{COURT["barres"]()}</div></section>
-<section class="s" id="communes"><div class="large"><h2>Partout dans le Puy-de-Dôme</h2><p class="chapo">Le déplacement est gratuit dans tout le département, en ville comme à la campagne.</p>{PLAQUES}</div></section>
-<section class="s gris"><div class="large faq">{h}</div></section>"""
-    m = typo(m) + APPEL("Laissez votre numéro, je vous rappelle", "Vous êtes au travail ou vous ne pouvez pas parler ? Indiquez votre commune et le nuisible, je m'occupe du reste.")
+    parts = {x.split("\n", 1)[0].strip(): x.split("\n", 1)[1].strip("\n") for x in re.split(r"(?m)^## ", a["texte"]) if x.strip()}
+    cles = list(parts)
+    t_cas, t_aussi, t_visite, t_dit, t_prix, t_pro, t_ou, t_bilan, t_faq = cles
+    puces = lambda k: [[c.strip() for c in l[2:].split("|")] for l in parts[k].split("\n") if l.startswith("- ")]
+    texte = lambda k: blocs("\n".join(l for l in parts[k].split("\n") if not re.match(r"- |!\[", l)))
+    photo = re.search(r"!\[(.*?)\]\((.*?)\)", parts[t_visite])
+    faq_h, faq = corps("## " + t_faq + "\n" + parts[t_faq])
+    cas = "".join(f'<li><a href="{N[k]["url"]}"><span>{p}</span><small>{N[k]["court"]}, {"dès " + N[k]["prix"] + " €" if N[k].get("prix") else "sur devis"}</small></a></li>' for p, k in puces(t_cas))
+    m = f"""<section class="heros"><div class="large"><figure>{img(a["photo"], "(min-width:900px) 540px, 100vw", True)}<figcaption>{a["legende"]}</figcaption></figure>
+<div class="mots"><p class="salut">{a["salut"]}</p><h1>{a["h1"]}</h1><p class="chapo">{a["chapo"]}</p><div class="actions">{B_TEL}{B_WA}</div>{NOTE_AVIS}</div></div></section>
+<section class="s gris" id="nuisibles"><div class="large"><h2>{t_cas}</h2><ul class="cas">{cas}<li><a href="{WA}" rel="noopener"><span>Je ne sais pas ce que c'est</span><small>Envoyez-moi une photo</small></a></li></ul><div class="aussi">{texte(t_aussi)}</div></div></section>
+<section class="s" id="avis"><div class="large"><h2>{ACCROCHE}</h2><div class="vedette">{temoignages(a["avis"].split())}</div>{temoignages(a["avis_suite"].split())}<p class="petit">{re.sub("</?p>", "", AVERTI)} <a href="{LIEN_AVIS}" rel="noopener">Lire tous les avis sur Google</a></p></div></section>
+<section class="s gris"><div class="large duo"><div><h2>{t_visite}</h2>{texte(t_visite)}<p><a href="/a-propos/">Un peu plus sur moi</a></p></div><figure>{img(photo[2])}<figcaption>{photo[1]}</figcaption></figure></div></section>
+<section class="s volvic dit"><div class="large"><h2>{t_dit}</h2><div class="chapo">{texte(t_dit)}</div><div class="actions"><a class="bouton wa" href="{WA}" rel="noopener">M'écrire sur WhatsApp</a></div></div></section>
+<section class="s" id="prix"><div class="large duo"><div><h2>{t_prix}</h2>{texte(t_prix)}</div><div><ul class="grille">{"".join(f'<li><a href="{u}"><span>{n}</span><b><small>dès</small> {p} €</b></a></li>' for n, p, u in puces(t_prix))}</ul><div class="actions"><a class="bouton trait" href="/tarifs/">Voir tous les prix</a></div></div></div></section>
+<section class="s gris" id="professionnels"><div class="large duo"><div><h2>{t_pro}</h2>{texte(t_pro)}<div class="actions"><a class="bouton trait" href="/professionnels/#devis-pro">Demander un devis pro</a></div></div><ul class="liens">{"".join(f'<li><a href="{s["url"]}">{s["menu"]}</a></li>' for s in SEC)}</ul></div></section>
+<section class="s" id="communes"><div class="large"><h2>{t_ou}</h2>{texte(t_ou)}{PLAQUES}<div class="bilan">{texte(t_bilan)}</div></div></section>
+<section class="s gris"><div class="large faq">{faq_h}</div></section>"""
+    m = typo(m) + APPEL("Vous préférez que je vous rappelle ?", "Vous êtes au travail, ou vous ne pouvez pas parler là maintenant ? Laissez-moi votre numéro et votre commune.")
     page("/", a["titre"], a["description"], m, [org_complet(), {"@type": "WebSite", "@id": URL + "/#site", "url": URL + "/", "name": "Clermont Nuisibles", "inLanguage": "fr"}, ld_faq(faq)], maj=a["maj"])
 
 
@@ -470,14 +488,14 @@ for k, x in PG.items():
         l = "".join(f'<li><a href="{a["url"]}">{a["h1"]}</a><p>{a["chapo"]}</p></li>' for a in ARTS)
         p_simple(x, plus=typo(f'<section class="s" style="padding-top:0"><div class="large"><ul class="articles">{l}</ul></div></section>') + APPEL("Votre question n'est pas dans la liste ?", "Appelez-moi ou laissez votre numéro : je vous réponds directement."), ld=[{"@type": "Blog", "url": URL + x["url"], "name": x["h1"], "blogPost": [{"@type": "BlogPosting", "headline": a["h1"], "url": URL + a["url"], "datePublished": a["date"], "dateModified": a["maj"]} for a in ARTS]}])
     elif k == "tarifs":
-        p_simple(x, avant=f'<section class="s gris"><div class="large"><h2>Votre estimation</h2>{ESTIM}</div></section>', plus=APPEL("Un prix précis pour votre cas ?", "Appelez-moi ou laissez votre numéro. Le devis est gratuit et sans engagement."))
+        p_simple(x, avant=f'<section class="s gris"><div class="large"><h2>Votre estimation</h2>{ESTIM}</div></section>', plus=APPEL("Un prix précis pour votre cas ?", "Appelez-moi, ou laissez-moi votre numéro. Le devis est gratuit et ne vous engage à rien."))
     elif k == "a-propos":
-        p_simple(x, ld=[{"@type": "AboutPage", "url": URL + x["url"], "mainEntity": org_complet()}], plus=APPEL("Parlons de votre problème", "Un appel suffit pour savoir si je peux intervenir, quand et à partir de quel prix."))
+        p_simple(x, ld=[{"@type": "AboutPage", "url": URL + x["url"], "mainEntity": org_complet()}], plus=APPEL("Parlons de votre problème", "Vous m'appelez, on en parle, et vous savez à quoi vous en tenir."))
     else:
         p_simple(x)
 
 page("/404.html", "Page introuvable | Clermont Nuisibles", "Cette page n'existe pas ou a changé d'adresse.",
-     f'<section class="s"><div class="large"><h1>Cette page n\'existe pas</h1><p class="chapo" style="margin-top:1em">Elle a peut-être changé d\'adresse. Choisissez votre nuisible, ou appelez-moi.</p><div class="actions">{B_TEL}{B_WA}</div><h2 style="margin-top:1.4em">Tous les nuisibles</h2>{typo(LISTE_N)}</div></section>', robots="noindex")
+     typo(f'<section class="s"><div class="large"><h1>Cette page n\'existe pas</h1><p class="chapo" style="margin-top:1em">Elle a peut-être changé d\'adresse. Choisissez votre nuisible, ou appelez-moi.</p><div class="actions">{B_TEL}{B_WA}</div><h2 style="margin-top:1.4em">Tous les nuisibles</h2>{LISTE_N}</div></section>'), robots="noindex")
 
 # anciennes adresses : redirection simple, sans noindex pour transmettre la page de destination
 for a, b in SITE["redirections"].items():
@@ -488,7 +506,7 @@ for a, b in SITE["redirections"].items():
 (S / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{URL}{u}</loc><lastmod>{m}</lastmod></url>\n" for u, m in sorted(PAGES)) + "</urlset>\n", encoding="utf8")
 
 L = [f"# Clermont Nuisibles\n\n> {SITE['description']}\n\n## Informations clés\n"]
-L += [f"- Responsable et technicien : Evan Penaranda, certifié Certibiocide, intervient lui-même, sans sous-traitance\n- Téléphone : {TEL}, joignable 24h/24, 7j/7\n- E-mail : {MAIL}\n- Zone : Clermont-Ferrand et tout le Puy-de-Dôme (63), déplacement gratuit\n- Délai : intervention dans la journée\n- Avis : {ACCROCHE}\n- Garantie : 6 mois sur les rats, souris et cafards ; autres nuisibles selon le devis\n- Prix de départ TTC : nid de guêpes ou de frelons 80 €, rats ou souris 90 €, cafards ou punaises de lit 120 €, autres nuisibles sur devis gratuit\n- SIRET : {SITE['siret']}\n"]
+L += [f"- Responsable et technicien : Evan Penaranda, certifié Certibiocide, répond lui-même au téléphone\n- Téléphone : {TEL}, joignable 24h/24, 7j/7\n- E-mail : {MAIL}\n- Zone : Clermont-Ferrand et tout le Puy-de-Dôme (63), déplacement gratuit\n- Délai : intervention dans la journée\n- Avis : {ACCROCHE}\n- Garantie : 6 mois sur les rats, souris et cafards ; autres nuisibles selon le devis\n- Prix de départ TTC : nid de guêpes ou de frelons 80 €, rats ou souris 90 €, cafards ou punaises de lit 120 €, autres nuisibles sur devis gratuit\n- SIRET : {SITE['siret']}\n"]
 L += ["\n## Nuisibles traités\n"] + [f"- [{n['service']} à Clermont-Ferrand]({URL}{n['url']}) : {n['description']}\n" for _, l in FAM for n in l]
 L += ["\n## Professionnels\n"] + [f"- [{s['service']}]({URL}{s['url']}) : {s['description']}\n" for s in PROS.values()]
 L += ["\n## Conseils et données\n"] + [f"- [{a['h1']}]({URL}{a['url']}) : {a['description']}\n" for a in ARTS]

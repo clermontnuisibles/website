@@ -1,36 +1,35 @@
 titre: À propos | Evan Penaranda, Clermont Nuisibles, certifié Certibiocide
-h1: À propos de Clermont Nuisibles
+h1: Evan Penaranda, Clermont Nuisibles
 court: Qui je suis
 adresse: a-propos
 fiche: oui
-description: Evan Penaranda, technicien certifié Certibiocide, intervient lui-même à Clermont-Ferrand et dans le Puy-de-Dôme. Pas de sous-traitance, prix annoncé avant.
-chapo: Une entreprise d'ici, un seul interlocuteur. La personne qui répond au téléphone est celle qui sonne à votre porte.
+description: Evan Penaranda a créé Clermont Nuisibles à Clermont-Ferrand. Certifié Certibiocide, il répond lui-même au téléphone, de jour comme de nuit.
+chapo: Clermont Nuisibles, c'est moi. Quand vous appelez, je décroche. Vous me racontez ce qui se passe, et on trouve une solution.
+photo: evan-nid
+legende: Ce jour-là, un nid de frelons asiatiques, descendu avec sa branche.
 ---
-## Je m'appelle Evan Penaranda
-![Avec un nid de frelons asiatiques que j'ai décroché.](evan-nid)
-J'ai créé Clermont Nuisibles à Clermont-Ferrand. Je suis certifié Certibiocide, le certificat obligatoire pour utiliser les produits professionnels contre les rongeurs et les insectes.
-J'interviens dans tout le Puy-de-Dôme pour des particuliers, des commerces, des restaurants et des syndics. Je n'ai jamais laissé un client sans solution : mon taux de réussite est proche de 100 %. Quand un premier traitement ne suffit pas, je reviens et je cherche autrement.
-## Pourquoi je travaille seul
-Dans ce métier, le plus important est de comprendre d'où vient le problème. Si une personne prend l'appel, qu'une autre établit le devis et qu'une troisième traite, l'information se perd. Chez moi, tout reste dans la même tête : ce que vous m'avez décrit, ce que j'ai vu, ce que j'ai posé et ce qu'il faut contrôler.
+## Ce que je fais
+J'ai créé Clermont Nuisibles à Clermont-Ferrand. Je m'occupe des rats, des souris, des punaises de lit, des cafards, des nids de guêpes, et de tout ce qui gratte, pique ou grignote dans les maisons du Puy-de-Dôme. Je travaille chez des particuliers, et aussi pour des commerces, des restaurants et des syndics.
+Je suis certifié Certibiocide. C'est le certificat obligatoire pour utiliser les produits professionnels contre les rongeurs et les insectes.
+## Comment je travaille
+Vous parlez à la même personne du début à la fin. Ce que vous m'avez raconté au téléphone, ce que j'ai vu chez vous, ce que j'ai posé, ce qu'il faut contrôler : je l'ai en tête, et vous n'avez pas à tout répéter.
+Je n'ai jamais laissé un client sans solution. Mon taux de réussite est proche de 100 %, pour une raison simple : quand un premier traitement ne suffit pas, je reviens et je cherche autrement.
 ## Ce que je vous promets
-- **Un diagnostic honnête.** Si vous n'avez pas besoin de moi, je vous le dis. Un nid de guêpes vide en hiver ne se paie pas.
-- **Un prix avant de commencer.** Écrit, TTC, déplacement compris.
-- **Des produits homologués,** utilisés à la bonne dose, là où il faut.
-- **Un rapport écrit** après chaque intervention, utile pour votre propriétaire, votre syndic ou un contrôle.
-- **Une garantie de 6 mois** pour les rats, les souris et les cafards.
-![Intervention sur une toiture, en combinaison de protection.](evan-toit-large)
+- **Si vous n'avez pas besoin de moi, je vous le dis.** Un nid de guêpes vide en plein hiver, par exemple, ça ne se paie pas.
+- **Vous avez le prix avant que je commence,** TTC, déplacement compris.
+- **Vous avez un rapport écrit,** pour votre propriétaire, votre syndic ou un contrôle.
+- **Les rats, les souris et les cafards sont garantis 6 mois.** S'ils reviennent, je reviens, et vous ne repayez pas.
+![Sur un toit, en combinaison.](evan-toit-large)
 ## Ce que je ne fais pas
-- Je ne vends pas de traitement « préventif » sans raison.
-- Je ne promets pas un résultat en un passage pour des punaises installées.
-- Je ne piège pas une espèce protégée, et je vous explique la règle.
-- Je n'établis pas les diagnostics termites exigés pour une vente : c'est le métier d'un diagnostiqueur certifié.
-## Les avis de mes clients
+- Vendre un traitement « préventif » quand il n'y a rien à traiter
+- Promettre de régler en une fois des punaises bien installées
+- Piéger une espèce protégée
+- Établir le diagnostic termites pour une vente : c'est le métier d'un diagnostiqueur certifié
+## Ce qu'en disent mes clients
 {{avis rats punaises2 combles}}
-## Repères
+## Côté papiers
 - Clermont Nuisibles, entreprise individuelle Evan Penaranda
 - SIRET 100 387 190 00018
-- Siège à Romagnat (63540), interventions uniquement chez les clients
-- Certifié Certibiocide
+- Siège à Romagnat (63540), local rue Blatin à Clermont-Ferrand. Je me déplace chez vous, je ne reçois pas de public
+- Certifié Certibiocide ([le certificat, sur le site de France Compétences](https://www.francecompetences.fr/recherche/rs/6442/))
 - Joignable 24h/24, 7j/7
-## Sources
-- [Le Certibiocide « nuisibles », France Compétences](https://www.francecompetences.fr/recherche/rs/6442/)

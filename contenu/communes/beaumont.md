@@ -5,25 +5,25 @@ nom: Beaumont
 prep: à
 voisins: aubiere romagnat ceyrat clermont-ferrand
 nuisibles: fourmis guepes cafards souris punaises-de-lit mites
-chapo: Entre l'ancien bourg autour de l'abbaye, les résidences et les pavillons, Beaumont demande un œil différent à chaque adresse. Voici où regarder, pièce par pièce.
+chapo: Un vieux bourg autour de l'abbaye, des résidences, des pavillons : à Beaumont, il y a un peu de tout. Faites le tour de la maison avec moi, pièce par pièce.
 ---
 ## Le tour de la maison en dix minutes
-- **Cuisine :** tirez le réfrigérateur et regardez derrière avec une lampe. Des grains noirs comme du poivre indiquent des cafards, des grains de riz noirs des souris.
-- **Salle de bains :** un poisson d'argent de temps en temps n'est pas grave. Plusieurs chaque soir signalent de l'humidité.
-- **Chambre :** passez la lampe sur les coutures du matelas deux fois par an, et après chaque voyage.
-- **Volets roulants :** au printemps, montez et descendez-les. Un bourdonnement dans le coffre, c'est un nid qui commence.
-- **Garage :** un sac de graines percé en bas est une signature de souris.
-- **Terrasse :** de petits tas de sable entre les dalles trahissent des fourmis.
+- **La cuisine :** tirez le frigo et regardez derrière avec une lampe. Des grains noirs comme du poivre, ce sont des cafards. Comme des grains de riz noirs, des souris.
+- **La salle de bains :** un poisson d'argent de temps en temps, ce n'est pas grave. Plusieurs tous les soirs, il y a trop d'humidité.
+- **La chambre :** passez la lampe sur les coutures du matelas deux fois par an, et après chaque voyage.
+- **Les volets roulants :** au printemps, montez-les et descendez-les. Si ça bourdonne dans le coffre, un nid est en train de se faire.
+- **Le garage :** un sac de graines percé en bas, c'est une souris.
+- **La terrasse :** des petits tas de sable entre les dalles, ce sont des fourmis.
 ## Dératisation à Beaumont
-Dans le vieux bourg, les maisons se touchent et les caves aussi : parlez-en au voisin avant de traiter seul. Dans les quartiers pavillonnaires, le composteur, le poulailler et le cabanon sont les trois points de départ les plus fréquents. Je traite la maison, puis je vous aide à supprimer ce qui attire les rongeurs dehors.
-## Guêpes dans un mur : ne bouchez pas
-C'est l'erreur la plus fréquente. Un trou bouché avec de la mousse ou du mastic oblige les guêpes à chercher une autre sortie, parfois vers une chambre. Laissez l'entrée libre, fermez la fenêtre la plus proche et appelez-moi. [Voir la page guêpes](/guepes/).
-## Résidences et copropriétés
-Un cafard dans un appartement concerne souvent la colonne entière. Je peux vérifier les logements voisins dans la même visite et remettre au syndic un compte rendu clair, logement par logement.
+Dans le vieux bourg, les maisons se touchent, et les caves aussi. Parlez-en au voisin avant de traiter tout seul. Dans les quartiers avec jardin, je regarde d'abord le composteur, le poulailler et le cabanon. Je traite la maison, puis on enlève ce qui les attire dehors.
+## Des guêpes dans un mur : ne bouchez pas
+Si vous bouchez le trou avec de la mousse ou du mastic, les guêpes cherchent une autre sortie, parfois du côté de la chambre. Laissez-leur le passage, fermez la fenêtre la plus proche et appelez-moi. [Voir la page guêpes](/guepes/).
+## En résidence
+Quand il y a des cafards dans un appartement, il y en a souvent dans toute la colonne. Je peux regarder chez les voisins pendant la même visite et envoyer un compte rendu au syndic, logement par logement.
 ## Questions fréquentes
-### Quel délai pour une intervention à Beaumont ?
-Dans la journée la plupart du temps. Beaumont est à quelques minutes de Clermont-Ferrand.
-### Faites-vous un prix si deux voisins sont touchés ?
-Appelez-moi ensemble : une seule visite pour deux logements se chiffre sur un même devis.
-### Le devis est-il payant ?
-Non. Le devis et le déplacement sont gratuits, et vous restez libre de votre décision.
+### Vous pouvez venir quand ?
+Dans la journée, la plupart du temps. Beaumont est à quelques minutes de Clermont-Ferrand.
+### On est deux voisins touchés, vous faites un prix ?
+Appelez-moi ensemble. Une seule visite pour deux logements, ça se met sur un seul devis.
+### Le devis est payant ?
+Non. Le devis et le déplacement sont gratuits, et vous décidez après.

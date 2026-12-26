@@ -7,46 +7,42 @@ maj: 2026-12-26
 photo: nid-guepes
 legende: Petit nid de guêpes polistes sous une toiture.
 nuisibles: guepes frelons-asiatiques
-chapo: Les pompiers ne se déplacent plus pour un nid sans danger immédiat, ou alors ils le facturent. Voici le bon numéro selon l'endroit et l'insecte.
+chapo: Dans le Puy-de-Dôme, les pompiers font payer un nid quand il n'y a pas de danger immédiat. Je vous dis qui appeler, selon l'endroit et selon l'insecte.
 ---
-## À retenir
-- Nid chez vous : une entreprise certifiée. À partir de 80 € TTC chez Clermont Nuisibles.
-- Nid sur la voie publique ou dans une école : la mairie.
-- Essaim d'abeilles : un apiculteur, qui le récupère.
-- Allergie, malaise ou piqûre dans la gorge : le 15 ou le 112.
-## Qui appeler, selon la situation
-| Où est le nid ? | Qui appeler | Qui paie |
-| Votre maison, votre jardin | Une entreprise certifiée | Vous, ou votre propriétaire selon le cas |
-| Un appartement loué | Le propriétaire ou l'agence d'abord | À voir selon l'endroit et le bail |
-| Les parties communes d'un immeuble | Le syndic | La copropriété |
-| Une rue, un parc, une école | La mairie | La commune |
+> **Allergie, malaise, piqûre dans la bouche ou la gorge :** appelez le 15 ou le 112, tout de suite.
+## Où est le nid ?
+| Où | Qui appeler | Qui paie |
+| Chez vous, dans votre jardin | Une entreprise certifiée | Vous, ou votre propriétaire selon le cas |
+| Dans un appartement que vous louez | Le propriétaire ou l'agence d'abord | À voir selon l'endroit et le bail |
+| Dans les parties communes d'un immeuble | Le syndic | La copropriété |
+| Dans une rue, un parc, une école | La mairie | La commune |
 | Chez un voisin qui ne fait rien | Le voisin par écrit, puis la mairie | Le voisin |
-| Un nid de frelons asiatiques, partout | La mairie et frelonsasiatiques.fr pour le signalement, puis une entreprise | Le propriétaire du terrain, sauf aide locale |
+| Un nid de frelons asiatiques, n'importe où | La mairie et frelonsasiatiques.fr pour le signaler, puis une entreprise | Le propriétaire du terrain, sauf aide locale |
 ## Et les pompiers ?
-Dans le Puy-de-Dôme, les interventions non urgentes des pompiers sont payantes depuis le 1er juin 2016, et les nids de guêpes et de frelons en font partie. Lors de la mise en place, le service départemental annonçait 200 à 250 € pour un nid. Ces montants ont pu changer depuis.
-Ils restent évidemment le bon numéro s'il y a un danger immédiat : le 18 ou le 112.
-## Guêpe, frelon ou abeille : ne pas se tromper
-- **Abeille :** brune et velue, en grappe silencieuse sur une branche. Ne traitez pas, un apiculteur vient la chercher.
-- **Guêpe :** jaune vif et noire, taille fine, autour de la table l'été.
-- **Frelon européen :** gros, jaune et roux, attiré par la lumière le soir.
-- **Frelon asiatique :** sombre, avec le bout des pattes jaune, actif le jour.
-Une photo suffit. Je vous réponds même si vous n'avez pas besoin de moi.
-## Que faire en attendant
+Dans le Puy-de-Dôme, quand ce n'est pas urgent, ils font payer depuis le 1er juin 2016, et les nids de guêpes et de frelons sont concernés. À l'époque, le service départemental annonçait 200 à 250 € pour un nid. Ça a pu changer depuis.
+S'il y a un danger immédiat, par contre, n'hésitez pas : c'est le 18 ou le 112.
+## Guêpe, frelon ou abeille ?
+- **L'abeille :** brune et velue, en grappe sur une branche. N'y touchez pas, un apiculteur vient la chercher.
+- **La guêpe :** jaune vif et noire, la taille fine, autour de votre assiette l'été.
+- **Le frelon européen :** gros, jaune et roux, attiré par la lumière le soir.
+- **Le frelon asiatique :** sombre, le bout des pattes jaune, dehors le jour.
+Envoyez-moi une photo si vous hésitez. Je vous réponds même si vous n'avez pas besoin de moi.
+## En attendant que quelqu'un vienne
 1. Éloignez les enfants et les animaux, fermez les fenêtres du côté du nid
-2. Arrêtez la tondeuse et le taille-haie : les vibrations déclenchent l'attaque
+2. Arrêtez la tondeuse et le taille-haie : les vibrations les font attaquer
 3. Ne bouchez pas l'entrée et n'arrosez pas le nid
-4. Prenez une photo de loin et repérez le trajet des insectes
-5. Prévenez les voisins et le facteur si le nid est près du portail
+4. Prenez une photo de loin et regardez par où elles passent
+5. Prévenez les voisins, et le facteur si le nid est près du portail
 ## Combien coûte une entreprise ?
-Chez moi, à partir de 80 € TTC, déplacement gratuit dans tout le Puy-de-Dôme. Le prix monte si le nid est haut, difficile d'accès ou très gros. Je vous le confirme avant d'intervenir, souvent sur simple photo.
-Méfiez-vous des numéros nationaux trouvés en publicité : demandez toujours le prix total, déplacement compris, et le nom de l'entreprise qui viendra. Une majoration annoncée sur place n'est pas acceptable.
+Chez moi, à partir de 80 € TTC, déplacement gratuit dans tout le Puy-de-Dôme. C'est plus cher si le nid est haut, difficile à atteindre ou très gros. Je vous le confirme avant de commencer, souvent avec une simple photo.
+Faites attention aux numéros nationaux qu'on trouve en publicité. Demandez le prix total, déplacement compris, et le nom de l'entreprise qui viendra. Si le prix grimpe une fois sur place, vous avez le droit de dire non.
 ## Questions fréquentes
-### Les pompiers viennent-ils pour un nid de frelons ?
-Seulement en cas de danger immédiat. Pour un nid chez un particulier sans urgence, l'intervention est payante dans le Puy-de-Dôme depuis 2016.
-### La mairie peut-elle obliger mon voisin à agir ?
-Le maire peut intervenir quand la sécurité est en jeu. Commencez par un message écrit au voisin, puis contactez la mairie avec des photos.
-### Un nid en hiver, faut-il appeler ?
-Non, sauf s'il menace de tomber. Il est vide et ne sera pas réutilisé.
+### Les pompiers viennent pour un nid de frelons ?
+S'il y a un danger immédiat, oui. Pour un nid chez un particulier, sans urgence, c'est payant dans le Puy-de-Dôme depuis 2016.
+### La mairie peut obliger mon voisin à faire quelque chose ?
+Le maire peut intervenir quand il y a un danger. Commencez par un message écrit au voisin, puis contactez la mairie avec des photos.
+### J'ai un nid en plein hiver, j'appelle ?
+Non, sauf s'il risque de tomber. Il est vide, et il ne resservira pas.
 ## Sources
 - [Tarification de certaines interventions des pompiers dans le Puy-de-Dôme, France 3 Auvergne](https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/puy-de-dome/tarification-de-certaines-interventions-des-pompiers-dans-le-puy-de-dome-967729.html)
 - [Le Puy-de-Dôme instaure des tarifs pour les interventions mineures, La Gazette des communes](https://www.lagazettedescommunes.com/436594/le-puy-de-dome-instaure-des-tarifs-dissuasifs-pour-reduire-les-interventions-mineures-des-sapeurs-pompiers/)

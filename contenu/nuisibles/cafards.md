@@ -13,54 +13,42 @@ photo: piege-cafards
 legende: Boîte de détection relevée lors d'une intervention.
 voisins: souris fourmis punaises-de-lit mouches
 appel: Des cafards dans la cuisine ?
-chapo: Un cafard vu le jour, c'est souvent une colonie derrière le réfrigérateur. Je pose un gel professionnel là où ils se cachent, sans odeur et sans vous faire quitter les lieux.
+chapo: Vous avez allumé la cuisine et quelque chose a filé derrière le frigo ? Je pose un gel là où ils se cachent. Ça ne sent rien, et vous n'avez pas à quitter l'appartement.
+jour: oui
 ---
-## L'essentiel
-- Prix : À partir de 120 € TTC, déplacement et devis gratuits
-- Délai : Dans la journée, 7j/7
-- Méthode : Gel appât dans les cachettes, pièges de contrôle, second passage si besoin
-- Premiers effets : En général en 2 à 5 jours
-- Garantie : 6 mois, je repasse gratuitement s'ils reviennent
-## Quelle blatte avez-vous ?
-| Espèce | À quoi elle ressemble | Où elle vit |
-| Blatte germanique | 12 à 15 mm, brun clair, deux bandes sombres derrière la tête | Cuisines et salles de bains chauffées |
-| Blatte orientale | 20 à 27 mm, brun très foncé à noir | Caves, canalisations, rez-de-chaussée frais |
-| Blatte américaine | 30 à 40 mm, brun rouge | Sous-sols chauds, égouts, locaux techniques |
-| Blatte de jardin | 9 à 14 mm, beige, vole vers la lumière | Dehors. Elle entre par erreur l'été et meurt vite |
-En appartement, c'est presque toujours la germanique. Une femelle porte jusqu'à une quarantaine d'œufs dans une seule capsule, d'où la vitesse à laquelle une cuisine se remplit. La blatte de jardin, elle, ne s'installe pas : inutile de traiter toute la maison pour elle.
+## Ce que vous avez vu
+En appartement, c'est presque toujours la blatte germanique : 12 à 15 mm, brun clair, deux bandes sombres derrière la tête. Elle aime la chaleur des cuisines et des salles de bains. Une femelle porte jusqu'à une quarantaine d'œufs dans une seule capsule, alors ça va vite.
+Plus grosse, presque noire, à la cave ou au rez-de-chaussée, c'est la blatte orientale. Très grosse et brun rouge, dans un local chaud ou près des égouts, c'est l'américaine.
+Et si elle est beige et qu'elle vole vers la lumière l'été, c'est une blatte de jardin. Elle est entrée par erreur, elle meurt vite, et il n'y a rien à traiter.
 ## Où regarder ce soir
-Attendez une heure après avoir éteint, puis entrez dans la cuisine avec une lampe.
-- Derrière et sous le réfrigérateur, le lave-vaisselle et le four
-- Dans les charnières et les angles hauts des placards
-- Autour des tuyaux sous l'évier et derrière la machine à laver
-- Dans le moteur de la machine à café et le bloc de prises
-Des grains noirs comme du poivre moulu, des capsules brunes de quelques millimètres et une odeur douceâtre confirment le problème.
-## Pourquoi le gel plutôt que la bombe
-Le cafard mange le gel, retourne dans sa cachette et contamine les autres par ses déjections et son cadavre. Le produit va donc là où aucune bombe n'arrive. Un aérosol du commerce fait l'inverse : il en tue quelques-uns et disperse le reste dans les autres pièces, puis chez les voisins.
-1. **Je pose des pièges de contrôle** pour savoir où et combien ils sont.
-2. **J'applique le gel** en petits points, dans les fentes, hors de portée des enfants et des aliments.
-3. **Je reviens si les pièges sont encore pleins,** avec un autre produit si nécessaire.
+Attendez une heure après avoir éteint, puis entrez dans la cuisine avec une lampe. Regardez :
+- derrière et sous le réfrigérateur, le lave-vaisselle et le four
+- dans les charnières et les angles hauts des placards
+- autour des tuyaux sous l'évier et derrière la machine à laver
+- dans la machine à café et le bloc de prises
+Des petits grains noirs comme du poivre, des capsules brunes de quelques millimètres ou une odeur un peu sucrée : il y en a.
+## Pourquoi je pose un gel
+Le cafard mange le gel, retourne dans sa cachette et contamine les autres. Le produit va donc là où aucune bombe n'arrive. Avec un aérosol du commerce, vous en tuez trois, et les autres partent dans la pièce d'à côté, puis chez les voisins.
+Je pose d'abord des pièges pour savoir où ils sont et combien. Ensuite, j'applique le gel en petits points dans les fentes, hors de portée des enfants et des aliments. Vous voyez en général les premiers effets en 2 à 5 jours. Si les pièges sont encore pleins, je reviens.
 {{avis cafards}}
-## En immeuble : le vrai problème, ce sont les gaines
-Les cafards passent d'un logement à l'autre par les colonnes d'eau, les gaines techniques et les vide-ordures. Si un seul appartement est traité, il peut être contaminé de nouveau par le voisin. Prévenez le syndic ou le bailleur et demandez un traitement des logements touchés et des parties communes le même jour. Voir l'offre pour les [syndics et copropriétés](/professionnels/syndics-coproprietes/).
-## Les erreurs qui les font durer
-- Nettoyer les points de gel : c'est le produit qui travaille
-- Vaporiser un insecticide à côté du gel : les cafards ne le mangent plus
-- Arrêter dès qu'on n'en voit plus : les capsules peuvent encore éclore
-- Laisser une fuite sous l'évier : l'eau les attire autant que la nourriture
+## En immeuble, parlez-en au syndic
+Ils passent d'un logement à l'autre par les gaines, les colonnes d'eau et les vide-ordures. Si on traite seulement chez vous, ils peuvent revenir de chez le voisin. Le mieux, c'est de traiter le même jour les logements touchés et les parties communes. J'ai une page pour [les syndics et les copropriétés](/professionnels/syndics-coproprietes/), vous pouvez la leur envoyer.
+## Pour que le gel fasse son travail
+- Ne nettoyez pas les petits points de gel
+- Ne vaporisez rien à côté, sinon ils n'en mangent plus
+- Laissez-le en place même si vous n'en voyez plus : des capsules peuvent encore éclore
+- Réparez la fuite sous l'évier, l'eau les attire autant que la nourriture
 ## Questions fréquentes
 ### Combien coûte un traitement contre les cafards ?
-À partir de 120 € TTC, selon la surface et l'ampleur de l'infestation. Le devis et le déplacement sont gratuits.
-### Combien de temps avant de voir un résultat ?
-En général 2 à 5 jours. Il est normal d'en voir davantage les premiers jours, car ils sortent affaiblis. Une grosse infestation demande un second passage.
-### Dois-je quitter mon logement ?
-Non. Le gel s'applique dans les recoins, sans odeur. Vous pouvez cuisiner le soir même.
-### Pourquoi j'en vois alors que ma cuisine est propre ?
-La propreté aide, mais elle ne suffit pas. Ils arrivent par les gaines, les cartons de livraison et l'électroménager d'occasion.
-### Faut-il traiter tout l'immeuble ?
-Pas toujours, mais il faut vérifier les logements voisins et les gaines. Si plusieurs sont touchés, un traitement en même temps est nettement plus efficace.
-### Que se passe-t-il s'ils reviennent ?
-Pendant 6 mois après la fin du traitement, je repasse gratuitement. Les modalités sont écrites sur le devis.
+À partir de 120 € TTC, selon la surface et l'ampleur du problème. Le devis et le déplacement sont gratuits.
+### Est-ce que je dois quitter l'appartement ?
+Non. Le gel se pose dans les recoins et ne sent rien. Vous pouvez cuisiner le soir même.
+### C'est normal d'en voir plus juste après ?
+Oui, les premiers jours, ils sortent affaiblis. Quand il y en a beaucoup, un deuxième passage est nécessaire.
+### Ma cuisine est propre, pourquoi j'en ai ?
+Ils arrivent par les gaines, les cartons de livraison et l'électroménager d'occasion. La propreté aide, mais elle ne suffit pas.
+### Et s'ils reviennent ?
+Pendant 6 mois, je repasse gratuitement. C'est écrit sur le devis.
 ## Sources
 - [Certibiocide et produits insecticides, ministère de la Transition écologique](https://www.ecologie.gouv.fr/politiques-publiques/produits-biocides)
 - [Logement décent, service-public.gouv.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F2042)

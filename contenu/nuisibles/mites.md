@@ -8,40 +8,34 @@ panneau: Mites
 service: Traitement des mites et anthrènes
 picto: mite
 voisins: souris poissons-d-argent cafards puces
-chapo: Un petit papillon dans la cuisine, un pull troué, un tapis qui se dégarnit : trois insectes différents, trois foyers différents. Le bon traitement commence par savoir lequel.
+chapo: Un petit papillon dans la cuisine, un pull troué, un tapis qui se dégarnit : ce sont trois insectes différents. Je trouve lequel vous avez, et surtout d'où il sort.
+jour: oui
 ---
-## L'essentiel
-- Prix : Sur devis gratuit, déplacement gratuit
-- Délai : Dans la journée, 7j/7
-- Méthode : Recherche du foyer, tri, puis traitement ciblé
-- Bon à savoir : Ce sont les larves qui mangent, pas les papillons
-- Aussi pour : Boulangeries, épiceries, réserves, magasins de textile
 ## Laquelle avez-vous ?
-| | Où on la voit | Le dégât | Le foyer |
-| Mite alimentaire | Vol en zigzag dans la cuisine, le soir | Fils de soie et petits vers dans la farine, le riz, les fruits secs | Un paquet ouvert, parfois des croquettes |
-| Mite des vêtements | Rarement en vol, elle fuit la lumière | Trous irréguliers dans la laine, le cachemire, la soie | Une penderie sombre, un tapis sous un meuble |
-| Anthrène | Petit coléoptère rond sur le rebord de la fenêtre au printemps | Tapis et lainages rongés, petites peaux velues | Plinthes, tapis, vieux nid d'oiseau ou de guêpes |
-Les anthrènes sont souvent prises pour des mites. J'en ai traité plusieurs fois cette année, dans des tapis et des chambres.
-## Mites alimentaires : le tri qui règle la moitié du problème
+- **La mite alimentaire :** un petit papillon qui vole en zigzag dans la cuisine, le soir. Vous trouvez des fils et des petits vers dans la farine, le riz ou les fruits secs.
+- **La mite des vêtements :** vous ne la verrez presque jamais voler, elle fuit la lumière. Elle laisse des trous irréguliers dans la laine, le cachemire et la soie.
+- **L'anthrène :** un petit coléoptère rond, qu'on voit sur le rebord de la fenêtre au printemps. Ses larves velues rongent les tapis et les lainages.
+On prend souvent les anthrènes pour des mites. J'en ai traité plusieurs fois en 2026, dans des tapis et des chambres. Pour les trois, ce sont les larves qui mangent, pas les papillons.
+## Dans la cuisine : le grand tri
 1. Videz tous les placards, pas seulement celui où vous avez vu un papillon
-2. Jetez les paquets contenant des fils, des grumeaux ou des vers, dans un sac fermé, dehors
+2. Jetez dehors, dans un sac fermé, les paquets avec des fils, des grumeaux ou des vers
 3. Aspirez les angles, les trous d'étagères et les rails, puis jetez le sac
-4. Lavez à l'eau savonneuse, sans oublier le dessus des placards et les plafonds : les larves y montent pour faire leur cocon
-5. Rangez tout ce qui est sec dans des bocaux ou des boîtes à joint
-Une vieille infestation se cache souvent dans un paquet oublié : farine de l'an dernier, graines pour oiseaux, thé, chocolat, piment.
-## Mites des vêtements et anthrènes : protéger la laine
+4. Lavez au savon, y compris le dessus des placards et le plafond : les larves y montent pour faire leur cocon
+5. Rangez ce qui est sec dans des bocaux ou des boîtes à joint
+Le coupable, c'est souvent un paquet oublié : la farine de l'an dernier, les graines pour oiseaux, le thé, le chocolat, le piment.
+## Dans les placards et les tapis
 - Lavez à 60 °C ce qui le supporte. Pour la laine et la soie, 72 heures au congélateur dans un sac fermé
-- Aspirez sous les meubles et le long des plinthes, là où les poils et les poussières s'accumulent
+- Aspirez sous les meubles et le long des plinthes, là où les poils et la poussière s'accumulent
 - Rangez les pulls propres : une tache de repas ou de transpiration attire les larves
-- La lavande et le cèdre parfument, mais n'arrêtent pas une infestation
+- La lavande et le cèdre sentent bon, mais ils n'arrêtent pas les mites
 ## Quand m'appeler
-Si des papillons volent encore trois semaines après un tri complet, il reste un foyer que vous ne voyez pas : derrière une plinthe, dans un faux plafond, sous un parquet. Je le cherche, je traite les zones précises, et je vous dis si un second passage est utile.
+Si vous voyez encore des papillons trois semaines après avoir tout trié, il reste quelque chose que vous ne voyez pas : derrière une plinthe, dans un faux plafond, sous le parquet. Je cherche, je traite l'endroit précis, et je vous dis s'il faut repasser.
 ## Questions fréquentes
-### Combien coûte un traitement contre les mites ?
-Le prix dépend de la surface et du nombre de foyers. Le devis et le déplacement sont gratuits.
-### J'ai mangé un aliment avec des mites, est-ce grave ?
+### Combien ça coûte ?
+Ça dépend de la surface et du nombre d'endroits à traiter. Le devis et le déplacement sont gratuits.
+### J'en ai mangé sans le savoir, est-ce grave ?
 C'est désagréable, mais en général sans danger. Jetez le reste du paquet.
-### Les pièges à phéromones suffisent-ils ?
-Ils attirent les mâles et servent à surveiller. Ils ne suffisent pas à arrêter une infestation, car les femelles déjà fécondées continuent de pondre.
-### Intervenez-vous dans une boulangerie ou une réserve ?
-Oui, en dehors des heures de production, avec un rapport écrit. Voir l'offre pour les [métiers de bouche](/professionnels/restaurants/).
+### Les pièges à phéromones suffisent ?
+Ils attirent les mâles et servent à surveiller. Les femelles déjà fécondées continuent de pondre, donc ils ne règlent pas tout.
+### Vous intervenez dans une boulangerie ou une réserve ?
+Oui, en dehors des heures de production, avec un rapport écrit. Voir la page [métiers de bouche](/professionnels/restaurants/).

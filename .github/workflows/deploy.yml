@@ -60,3 +60,13 @@ jobs:
       - name: Déploiement sur GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+      # Signale les pages à Bing, dont l'index alimente aussi plusieurs IA (protocole IndexNow, sans compte)
+      - name: Signalement des pages (IndexNow)
+        if: github.event_name == 'push'
+        continue-on-error: true
+        run: |
+          URLS=$(grep -o '<loc>[^<]*' src/sitemap.xml | sed 's/<loc>/"/; s/$/"/' | paste -sd, -)
+          curl -sS -m 30 -o /dev/null -w "IndexNow : %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d "{\"host\":\"clermont-nuisibles.fr\",\"key\":\"85646791865bf0164080353d359a3d64\",\"keyLocation\":\"https://clermont-nuisibles.fr/85646791865bf0164080353d359a3d64.txt\",\"urlList\":[$URLS]}"

@@ -28,6 +28,10 @@ Dans `contenu/pages/accueil.md`, changez les mots mais gardez les neuf parties d
 
 Puis envoyez `contenu/` et `src/` ensemble sur `main`. Le site est à jour une à deux minutes plus tard.
 
+## Le ton
+
+C'est Evan qui parle, à la première personne, comme au téléphone : phrases courtes, mots de tous les jours, et on part de ce que vit le client. Pas d'encadré résumé, pas de slogan. Rien d'inventé : ni chiffre, ni avis, ni photo. Jamais de nom ni d'adresse de client.
+
 ## Ajouter un article
 
 Copiez un fichier de `contenu/articles/`, changez l'en-tête et le texte, puis relancez `build.py`. Le menu, le plan du site et `llms.txt` se mettent à jour seuls.

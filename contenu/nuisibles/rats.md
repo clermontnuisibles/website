@@ -71,4 +71,4 @@ Un rat vu en plein jour signale souvent qu'il y en a d'autres, ou que le terrier
 ## Sources
 - [Certibiocide et produits contre les rongeurs, ministère de la Transition écologique](https://www.ecologie.gouv.fr/politiques-publiques/produits-biocides)
 - [Logement décent, service-public.gouv.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F2042)
-- [Leptospirose, Institut Pasteur](https://www.pasteur.fr/fr/centre-medical/fiches-maladies/leptospirose)
+- [Leptospirose, Santé publique France](https://www.santepubliquefrance.fr/leptospirose/la-maladie)

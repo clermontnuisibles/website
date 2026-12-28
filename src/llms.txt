@@ -13,6 +13,8 @@
 - SIRET : 100 387 190 00018
 
 ## Nuisibles traités
+- [Dératisation, vue d'ensemble](https://clermont-nuisibles.fr/deratisation/)
+- [Désinsectisation, vue d'ensemble](https://clermont-nuisibles.fr/desinsectisation/)
 - [Rats](https://clermont-nuisibles.fr/deratisation/rats/)
 - [Souris](https://clermont-nuisibles.fr/deratisation/souris/)
 - [Punaises de lit](https://clermont-nuisibles.fr/punaises-de-lit/)
